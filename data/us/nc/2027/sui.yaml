@@ -1,0 +1,23 @@
+schema_version: '0.1'
+jurisdiction: US-NC
+tax: state_unemployment_insurance
+effective_from: '2027-01-01'
+effective_to: null
+supersedes: data/us/nc/2026/sui.yaml
+source:
+  document: NC DES tax rate information page (HTML) (2027)
+  url: https://www.des.nc.gov/employers/tax-rate-information
+  retrieved: '2026-12-02'
+  sha256: 966286ad7f42af93bd161418c782f1f088cc185ba6da657f9cf9620a3eb3c3ff
+  notes: Extracted by pipeline; pages per PR body
+method: sui
+rounding:
+  to: '0.01'
+  mode: nearest
+  intermediate: none
+params:
+  wage_base: '35600'
+  new_employer_rate: '0.0100'
+  rate_range:
+    min: '0.0006'
+    max: '0.0576'
