@@ -1,0 +1,26 @@
+schema_version: '0.1'
+jurisdiction: US-HI
+tax: state_disability_insurance
+effective_from: '2027-01-01'
+effective_to: null
+supersedes: data/us/hi/2026/sdi.yaml
+source:
+  document: Hawaii DCD — Maximum Weekly Wage Base and Maximum Weekly Benefit Amount (annual TDI/WC/PHC
+    notice) (2027)
+  url: https://labor.hawaii.gov/dcd/files/2026/12/2027-Maximum-Weekly-Wage-Base-Weekly-Benefit-Amount.pdf
+  retrieved: '2026-12-03'
+  sha256: a05aafdf941beb1c6707a565c692a05c63ecb51c438e235c80a793d625184afe
+  notes: Extracted by pipeline; pages per PR body
+method: sdi
+rounding:
+  to: '0.01'
+  mode: nearest
+  intermediate: none
+params:
+  wage_definition: fica
+  components:
+  - name: TDI
+    rate: '0.0050'
+    employee_share: '1'
+    wage_base: null
+    weekly_max: '7.82'
