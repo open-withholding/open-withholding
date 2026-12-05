@@ -1,0 +1,20 @@
+schema_version: '0.1'
+jurisdiction: US-OH-SD-3203
+tax: local_income_withholding
+effective_from: '2027-01-01'
+effective_to: null
+source:
+  document: Ohio Department of Taxation — School Districts With an Income Tax (employer withholding rate
+    list) (2027) (2027)
+  url: https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/employer_withholding/2026-2027%20NYP%20Updates/School_Districts_2027.pdf
+  retrieved: '2026-12-05'
+  sha256: 95f8f06e403ca1cb7f0be65271ade0ab06eb70547c0cd1ce0f7bf07b1b02f78c
+  notes: Extracted by pipeline; pages per PR body; SD 3203 Cory-Rawson LSD (Hancock), traditional tax
+    base; rate from the printed list
+method: flat_rate
+rounding:
+  to: '0.01'
+  mode: nearest
+  intermediate: none
+params:
+  rate: '0.0175'
