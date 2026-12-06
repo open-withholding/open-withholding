@@ -510,7 +510,7 @@
         "changed_at": "2026-11-03",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Sun, 06 Dec 2026 01:38:48 GMT",
+        "last_modified": "Sun, 06 Dec 2026 10:15:48 GMT",
         "sha256": "a3202287cefff7cfcd396c5eb53cf33060003ab98795fcc6d4828799c0c0d3b1",
         "url": "https://labor.hawaii.gov/ui/contribution-rates-explained/"
       },
@@ -518,7 +518,7 @@
         "changed_at": "2026-11-03",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Sun, 06 Dec 2026 01:38:47 GMT",
+        "last_modified": "Sun, 06 Dec 2026 10:15:47 GMT",
         "sha256": "71a090b7ced0bcdbe6963a43708a66f117f098fba78c6c72b7ad950da9338992",
         "url": "https://labor.hawaii.gov/ui/tax-rate-schedule-and-weekly-benefit-amount/"
       }
@@ -1265,7 +1265,7 @@
         "hash_scheme": "text-v1",
         "last_modified": null,
         "sha256": "c50b8e96f1031aab59b6e5d2ed8845ca847429d1baaff6c73d5160ab35ee9a31",
-        "url": "https://muskegonheights.us/downloads/2024-employer-withholding-booklet/?wpdmdl=108764&ind=1707230145874&refresh=2a148c7c&filename=2024-Employer-withholding-booklet.pdf"
+        "url": "https://muskegonheights.us/downloads/2024-employer-withholding-booklet/?wpdmdl=108764&ind=1707230145874&refresh=60800a12&filename=2024-Employer-withholding-booklet.pdf"
       },
       "2025 Individual Tax Booklet ($600 per exemption)": {
         "changed_at": null,
@@ -1273,7 +1273,7 @@
         "hash_scheme": "text-v1",
         "last_modified": null,
         "sha256": "9c3513fffeec738f82d9acee3b4ee5246d4c488bf152fd7f9f05cc4609a28def",
-        "url": "https://muskegonheights.us/downloads/2025-individual-tax-booklet/?wpdmdl=140446&ind=1771537993248&refresh=ccf92d80&filename=2025-individual-tax-booklet.pdf"
+        "url": "https://muskegonheights.us/downloads/2025-individual-tax-booklet/?wpdmdl=140446&ind=1771537993248&refresh=60a13365&filename=2025-individual-tax-booklet.pdf"
       }
     },
     "first_seen": "2026-10-31"
@@ -1400,11 +1400,11 @@
     "checked_at": "2026-12-06",
     "documents": {
       "Walker Income Tax FAQ (cross-check)": {
-        "changed_at": "2026-11-27",
+        "changed_at": "2026-12-06",
         "etag": null,
         "hash_scheme": "text-v1",
         "last_modified": null,
-        "sha256": "7a7dd3739251603f7e4c252b36bc8c237deac26449b6c8568843f5505ef9cb31",
+        "sha256": "50c1e4c4160b37aac8edb9fc11952f3c5d864c1db84d61cba2d3618cf32f97ed",
         "url": "https://www.walker.city/FAQ.aspx?TID=20"
       },
       "Walker Withholding Tax Guide (1% / .5%; $600 per exemption)": {
@@ -1959,7 +1959,7 @@
         "changed_at": "2026-11-17",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Sun, 06 Dec 2026 01:38:59 GMT",
+        "last_modified": "Sun, 06 Dec 2026 10:15:58 GMT",
         "sha256": "cc450295828175f147ed68d509570316512c754c14d97d6bc1d78ef5a4e38c14",
         "url": "https://www.oregon.gov/employ/businesses/pages/current-tax-rate.aspx"
       },
@@ -2012,9 +2012,9 @@
     "documents": {
       "L&I Yearly Tax Highlights (HTML)": {
         "changed_at": null,
-        "etag": "\"47946-661dee854d9fe\"",
+        "etag": "\"47946-661f342124589\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Sat, 05 Dec 2026 08:37:48 GMT",
+        "last_modified": "Sun, 06 Dec 2026 08:54:33 GMT",
         "sha256": "d2ad0b72a89ab1219f2d34227e970200adf5e8a8ced6e4ffbbbb531dd4497364",
         "url": "https://www.pa.gov/agencies/dli/resources/for-employers-and-educators/how-to-file/uc-tax/yearly-tax-highlights"
       },
@@ -2034,17 +2034,17 @@
     "documents": {
       "L&I Employee Withholding page (HTML)": {
         "changed_at": "2026-11-03",
-        "etag": "\"39fd7-661dee5a2a743\"",
+        "etag": "\"39fd7-661f336bee4e0\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Sat, 05 Dec 2026 08:37:03 GMT",
+        "last_modified": "Sun, 06 Dec 2026 08:51:23 GMT",
         "sha256": "a35b7ac1ccf857fa7c3d3209d3da6551812c1070147ff0873882dd987685b557",
         "url": "https://www.pa.gov/agencies/dli/resources/for-employers-and-educators/how-to-file/uc-tax/employee-withholding"
       },
       "L&I Yearly Tax Highlights (HTML)": {
         "changed_at": null,
-        "etag": "\"47946-661dee854d9fe\"",
+        "etag": "\"47946-661f342124589\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Sat, 05 Dec 2026 08:37:48 GMT",
+        "last_modified": "Sun, 06 Dec 2026 08:54:33 GMT",
         "sha256": "d2ad0b72a89ab1219f2d34227e970200adf5e8a8ced6e4ffbbbb531dd4497364",
         "url": "https://www.pa.gov/agencies/dli/resources/for-employers-and-educators/how-to-file/uc-tax/yearly-tax-highlights"
       }
@@ -2068,7 +2068,7 @@
         "changed_at": "2026-11-27",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Sun, 06 Dec 2026 00:37:39 GMT",
+        "last_modified": "Sun, 06 Dec 2026 09:10:00 GMT",
         "sha256": "d546e1f761a7ac227ec4f61a7b1e935f613dd782b12096cd360f14dc2fcbfb61",
         "url": "https://dlt.ri.gov/employers/employer-tax-unit"
       },
@@ -2076,7 +2076,7 @@
         "changed_at": "2026-11-24",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Sun, 06 Dec 2026 00:51:04 GMT",
+        "last_modified": "Sun, 06 Dec 2026 09:10:19 GMT",
         "sha256": "88fa86de7c75a0f87dc47211c0ef029f33980977e1cd00ccbe226111c49bc5a5",
         "url": "https://dlt.ri.gov/press-releases/2026-tax-rates-unemployment-insurance-and-temporary-disability-insurance"
       }
@@ -2100,7 +2100,7 @@
         "changed_at": "2026-11-27",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Sun, 06 Dec 2026 00:37:39 GMT",
+        "last_modified": "Sun, 06 Dec 2026 09:10:00 GMT",
         "sha256": "d546e1f761a7ac227ec4f61a7b1e935f613dd782b12096cd360f14dc2fcbfb61",
         "url": "https://dlt.ri.gov/employers/employer-tax-unit"
       },
@@ -2108,7 +2108,7 @@
         "changed_at": "2026-11-24",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Sun, 06 Dec 2026 00:51:04 GMT",
+        "last_modified": "Sun, 06 Dec 2026 09:10:19 GMT",
         "sha256": "88fa86de7c75a0f87dc47211c0ef029f33980977e1cd00ccbe226111c49bc5a5",
         "url": "https://dlt.ri.gov/press-releases/2026-tax-rates-unemployment-insurance-and-temporary-disability-insurance"
       }
@@ -2286,17 +2286,17 @@
     "documents": {
       "VDOL Unemployment Tax Rates page (HTML)": {
         "changed_at": "2026-11-24",
-        "etag": "W/\"70969d010d50f9926fafc820f931d197-gzip\"",
+        "etag": "W/\"d8843a639b30c3deac8a43cc5f1fd963-gzip\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Sun, 06 Dec 2026 01:38:57 GMT",
+        "last_modified": "Sun, 06 Dec 2026 09:52:19 GMT",
         "sha256": "a79e37605afa9dae0c5b4b064b6123092af2bc9ecf2b99f8c03e40db90fafed0",
         "url": "https://labor.vermont.gov/unemployment-insurance/ui-employers/unemployment-tax-rates"
       },
       "VDOL press release: taxable wage base for the year (HTML; year-specific URL, bump annually)": {
         "changed_at": "2026-11-24",
-        "etag": "W/\"dcfb8a7825f2902ccf0672cb61b8e5be-gzip\"",
+        "etag": "W/\"312645def51b00219430d959b6e1bfee-gzip\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Sun, 06 Dec 2026 01:38:57 GMT",
+        "last_modified": "Sun, 06 Dec 2026 10:15:56 GMT",
         "sha256": "717d7eb0e90f814f3d83fd9c700bd9e6d34a014cc546607400e4307c6fda8671",
         "url": "https://labor.vermont.gov/press-release/vermont-department-labor-announces-unemployment-insurance-taxable-wage-base-2026"
       }
@@ -2424,7 +2424,7 @@
         "changed_at": "2026-11-03",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Sun, 06 Dec 2026 01:38:58 GMT",
+        "last_modified": "Sun, 06 Dec 2026 10:15:57 GMT",
         "sha256": "cbbd36c02fa37eeb06b68ba531213d7a40531e0152f76e358ff23cc869f3300f",
         "url": "https://dws.wyo.gov/dws-division/unemployment-insurance/employers/unemployment-tax-rates/"
       },
