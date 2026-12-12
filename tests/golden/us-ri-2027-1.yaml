@@ -1,0 +1,18 @@
+source:
+  document: Rhode Island Employer's Income Tax Withholding Tables (2027)
+  page: 9
+  example: Unmarried employee, weekly payroll period paid $2,195.00, Form RI W-4 claiming one exemption.
+    Exemption 19.23 subtracted gives 2,175.77 subject; tax 61.09 on first 1,629 at 3.75% plus 25.97 on
+    546.77 remainder at 4.75% = 87.06.
+as_of: '2027-06-15'
+input:
+  pay_frequency: weekly
+  gross_wages: '2195.00'
+  state:
+  - jurisdiction: US-RI
+    filing_status: all
+    allowances: 1
+    additional_withholding: '0'
+    rate_schedule: weekly
+expect:
+  state_withholding: '87.06'
