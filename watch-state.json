@@ -510,7 +510,7 @@
         "changed_at": "2026-11-03",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Mon, 14 Dec 2026 00:49:45 GMT",
+        "last_modified": "Mon, 14 Dec 2026 00:55:13 GMT",
         "sha256": "a3202287cefff7cfcd396c5eb53cf33060003ab98795fcc6d4828799c0c0d3b1",
         "url": "https://labor.hawaii.gov/ui/contribution-rates-explained/"
       },
@@ -518,7 +518,7 @@
         "changed_at": "2026-11-03",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Mon, 14 Dec 2026 00:49:44 GMT",
+        "last_modified": "Mon, 14 Dec 2026 00:55:12 GMT",
         "sha256": "71a090b7ced0bcdbe6963a43708a66f117f098fba78c6c72b7ad950da9338992",
         "url": "https://labor.hawaii.gov/ui/tax-rate-schedule-and-weekly-benefit-amount/"
       }
@@ -1959,7 +1959,7 @@
         "changed_at": "2026-12-10",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Mon, 14 Dec 2026 00:49:54 GMT",
+        "last_modified": "Mon, 14 Dec 2026 00:55:22 GMT",
         "sha256": "75cd1b6201e6158b78dd238b67c4debc2e64c7705eb59d2722677e7568bbc001",
         "url": "https://www.oregon.gov/employ/businesses/pages/current-tax-rate.aspx"
       },
@@ -2012,9 +2012,9 @@
     "documents": {
       "L&I Yearly Tax Highlights (HTML)": {
         "changed_at": null,
-        "etag": "\"47946-6628cf26d0407\"",
+        "etag": "W/\"47946-6628d7df1c7bd\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Mon, 14 Dec 2026 00:16:02 GMT",
+        "last_modified": "Mon, 14 Dec 2026 00:55:03 GMT",
         "sha256": "d2ad0b72a89ab1219f2d34227e970200adf5e8a8ced6e4ffbbbb531dd4497364",
         "url": "https://www.pa.gov/agencies/dli/resources/for-employers-and-educators/how-to-file/uc-tax/yearly-tax-highlights"
       },
@@ -2042,9 +2042,9 @@
       },
       "L&I Yearly Tax Highlights (HTML)": {
         "changed_at": null,
-        "etag": "\"47946-6628cf26d0407\"",
+        "etag": "W/\"47946-6628d7df1c7bd\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Mon, 14 Dec 2026 00:16:02 GMT",
+        "last_modified": "Mon, 14 Dec 2026 00:55:03 GMT",
         "sha256": "d2ad0b72a89ab1219f2d34227e970200adf5e8a8ced6e4ffbbbb531dd4497364",
         "url": "https://www.pa.gov/agencies/dli/resources/for-employers-and-educators/how-to-file/uc-tax/yearly-tax-highlights"
       }
@@ -2424,7 +2424,7 @@
         "changed_at": "2026-12-11",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Mon, 14 Dec 2026 00:49:54 GMT",
+        "last_modified": "Mon, 14 Dec 2026 00:55:22 GMT",
         "sha256": "7271bf59aa9b15344ff123ed6f5041c8524524c51f7cac4fd3a414f2aaccf4ef",
         "url": "https://dws.wyo.gov/dws-division/unemployment-insurance/employers/unemployment-tax-rates/"
       },
@@ -2432,7 +2432,7 @@
         "changed_at": "2026-12-12",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Mon, 14 Dec 2026 00:49:54 GMT",
+        "last_modified": "Mon, 14 Dec 2026 00:55:22 GMT",
         "sha256": "a29f7937bdb7609a30cd9f1fb9b3ff7511720e04289178cee6c0b499242cbd3e",
         "url": "https://dws.wyo.gov/dws-division/unemployment-insurance/wyui/unemployment-taxable-wage-base/"
       }
