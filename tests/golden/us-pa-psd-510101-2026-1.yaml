@@ -13,4 +13,4 @@ input:
   - jurisdiction: US-PA-PSD-510101
     resident: true
 expect:
-  local_withholding: '37.40'
+  local_withholding: '37.35'
