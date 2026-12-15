@@ -1,0 +1,28 @@
+schema_version: '0.1'
+jurisdiction: US-MT
+tax: state_unemployment_insurance
+effective_from: '2027-01-01'
+effective_to: null
+supersedes: data/us/mt/2026/sui.yaml
+source:
+  document: Montana UID Rate Explanation (PDF) (2027)
+  url: https://uid.dli.mt.gov/_docs/contributions-bureau/Rate-Explanation.pdf
+  retrieved: '2026-12-15'
+  sha256: 6427bed92fa4621e28de66bfc18c64061bbc5d82ecbedacad895d54398293f66
+  notes: Extracted by pipeline; pages per PR body
+method: sui
+rounding:
+  to: '0.01'
+  mode: nearest
+  intermediate: none
+params:
+  wage_base: '49600'
+  new_employer_rate: null
+  rate_range:
+    min: '0.0000'
+    max: '0.0612'
+  new_employer_rate_construction: '0.0180'
+  surtaxes:
+  - name: Administrative Fund Tax (AFT)
+    rate: '0.0018'
+    wage_base: '49600'
