@@ -1,14 +1,20 @@
-schema_version: '0.1'
+schema_version: '0.2'
 jurisdiction: US-TX
 tax: state_unemployment_insurance
 effective_from: '2026-01-01'
 effective_to: null
-source:
-  document: TWC Your Tax Rates page (HTML) (2026)
-  url: https://www.twc.texas.gov/programs/unemployment-tax/your-tax-rates
-  retrieved: '2026-10-28'
-  sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+supersedes: data/us/tx/2026/sui.yaml
+sources:
+- document: 'TWC Commission discussion paper: unemployment insurance tax rates for the target year (PDF;
+    year-specific URL, bump annually)'
+  url: https://www.twc.texas.gov/sites/default/files/ogc/mtg25/commission-meeting-material-111725-item9b-dp-2026-tax-rates-twc.pdf
+  retrieved: '2026-12-15'
+  sha256: c08abf087318a32e0767830ab9c24356f75c8024d09f0ca6618b17642a86018d
   notes: Extracted by pipeline; pages per PR body
+- document: TWC Your Tax Rates page (HTML)
+  url: https://www.twc.texas.gov/programs/unemployment-tax/your-tax-rates
+  retrieved: '2026-12-15'
+  sha256: 48bc09a378309a456475a4e1e561d444b32ad0e7ab2ec36d419e049014c388f8
 method: sui
 rounding:
   to: '0.01'
@@ -16,7 +22,7 @@ rounding:
   intermediate: none
 params:
   wage_base: '9000'
-  new_employer_rate: '0.0270'
+  new_employer_rate: null
   rate_range:
-    min: '0.0025'
-    max: '0.0625'
+    min: '0.0032'
+    max: '0.0632'
