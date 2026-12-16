@@ -1,0 +1,22 @@
+source:
+  document: 'Departmental Notice #1, How to Compute Withholding for State and County Income Tax (2027)'
+  page: 3
+  example: Weekly salary $800; five personal exemptions, three additional dependent, one first-time additional
+    dependent, two adopted child dependent exemptions; county rate 0.01 (county tax excluded from state
+    file). Taxable income $473.08.
+as_of: '2027-06-15'
+input:
+  pay_frequency: weekly
+  gross_wages: '800.00'
+  state:
+  - jurisdiction: US-IN
+    filing_status: ''
+    allowances: 0
+    additional_withholding: '0'
+    exemptions:
+      personal: 5
+      dependent: 3
+      first_time_dependent: 1
+      adopted: 2
+expect:
+  state_withholding: '13.72'
