@@ -1,0 +1,12 @@
+source:
+  document: Publication 15 (Circular E), Employer's Tax Guide (2027)
+  page: 30
+  example: Gavrielle pays Dan's employee share of social security and Medicare taxes on his behalf; FICA
+    on $1,000 annual wages = $62.00 social security + $14.50 Medicare = $76.50 (added to box 1 as additional
+    income).
+as_of: '2027-06-15'
+input:
+  pay_frequency: annually
+  gross_wages: '1000'
+expect:
+  fica_withholding: '76.50'

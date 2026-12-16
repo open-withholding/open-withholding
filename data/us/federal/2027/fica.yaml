@@ -1,0 +1,27 @@
+schema_version: '0.1'
+jurisdiction: US
+tax: fica
+effective_from: '2027-01-01'
+effective_to: null
+supersedes: data/us/federal/2026/fica.yaml
+source:
+  document: Publication 15 (Circular E), Employer's Tax Guide (2027)
+  url: https://www.irs.gov/pub/irs-pdf/p15.pdf
+  retrieved: '2026-12-16'
+  sha256: e7c28836faf33d732b88f5467ac689d9a3dbf0a14f75c7470c6d96902e7c6ff8
+  notes: Extracted by pipeline; pages per PR body
+method: fica
+rounding:
+  to: '0.01'
+  mode: nearest
+  intermediate: none
+params:
+  social_security:
+    employee_rate: '0.062'
+    employer_rate: '0.062'
+    wage_base: '192300'
+  medicare:
+    employee_rate: '0.0145'
+    employer_rate: '0.0145'
+    additional_employee_rate: '0.009'
+    additional_threshold: '200000'
