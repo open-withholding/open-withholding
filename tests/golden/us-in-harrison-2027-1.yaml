@@ -1,0 +1,24 @@
+source:
+  document: 'Departmental Notice #1, How to Compute Withholding for State and County Income Tax — county
+    rate table (2027) (2027)'
+  page: 3
+  example: Weekly salary $800; 5 personal exemptions, 3 additional dependent, 1 first-time dependent,
+    2 adopted child; county rate 0.01. Taxable income $473.08; county tax = 473.08 x .01 = $4.73 (county
+    amount). [assigned by arithmetic to the first matching county]
+as_of: '2027-06-15'
+input:
+  pay_frequency: weekly
+  gross_wages: '800.00'
+  locals:
+  - jurisdiction: US-IN-HARRISON
+    resident: true
+  state:
+  - jurisdiction: US-IN
+    filing_status: n_a
+    exemptions:
+      personal: 5
+      dependent: 3
+      first_time_dependent: 1
+      adopted: 2
+expect:
+  local_withholding: '4.73'

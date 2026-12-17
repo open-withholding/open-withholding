@@ -1,0 +1,31 @@
+schema_version: '0.1'
+jurisdiction: US-IN-VANDERBURGH
+tax: local_income_withholding
+effective_from: '2027-01-01'
+effective_to: null
+source:
+  document: 'Departmental Notice #1, How to Compute Withholding for State and County Income Tax — county
+    rate table (2027) (2027)'
+  url: https://www.in.gov/dor/files/dn01.pdf
+  retrieved: '2026-12-17'
+  sha256: 61adee185e1f66a62d49684f3c51e1c9b1b3040ddc36da6958e2010685d327d4
+  notes: Extracted by pipeline; pages per PR body; county Vanderburgh (code 82) rate from the printed
+    rate table
+method: deduction_constant_percentage
+rounding:
+  to: '0.01'
+  mode: nearest
+  intermediate: none
+params:
+  rate: '0.0125'
+  exemptions:
+    personal: '1000'
+    dependent: '1500'
+    first_time_dependent: '1500'
+    adopted: '3000'
+  periods_per_year:
+    daily: '365'
+    weekly: '52'
+    biweekly: '26'
+    semimonthly: '24'
+    monthly: '12'
