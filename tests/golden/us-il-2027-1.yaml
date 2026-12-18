@@ -1,0 +1,17 @@
+source:
+  document: Booklet IL-700-T, Illinois Withholding Income Tax Tables (2027)
+  page: 4
+  example: 'Automated payroll method: Alice paid $800 weekly, 2 allowances on Line 1 and 2 allowances
+    on Line 2; exemptions 8050/52=154.81, taxable 645.19 x .0495 = 31.94'
+as_of: '2027-06-15'
+input:
+  pay_frequency: weekly
+  gross_wages: '800.00'
+  state:
+  - jurisdiction: US-IL
+    filing_status: all
+    allowances: 2
+    additional_withholding: '0'
+    secondary_allowances: 2
+expect:
+  state_withholding: '31.94'
