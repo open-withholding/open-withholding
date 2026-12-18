@@ -1,0 +1,19 @@
+schema_version: '0.1'
+jurisdiction: US-NC
+tax: supplemental_wage_withholding
+effective_from: '2027-01-01'
+effective_to: null
+source:
+  document: NC-30, North Carolina Income Tax Withholding Tables and Instructions for Employers — supplemental
+    wage rule (2027)
+  url: https://www.ncdor.gov/income-tax-withholding-tables-and-instructions-employers/open
+  retrieved: '2026-12-18'
+  sha256: 314c3ce83053357920f9f23dc659739be48bace84c0cff571b91f1b57b935e42
+  notes: Extracted by pipeline; pages per PR body
+method: supplemental_flat_rate
+rounding:
+  to: '1.00'
+  mode: nearest
+  intermediate: none
+params:
+  rate: '0.0359'
