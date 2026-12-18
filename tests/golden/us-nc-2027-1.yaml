@@ -1,0 +1,16 @@
+source:
+  document: NC-30, North Carolina Income Tax Withholding Tables and Instructions for Employers (2027)
+  page: 19
+  example: Unmarried employee paid $450.00 weekly, single with two withholding allowances, using the percentage
+    method
+as_of: '2027-06-15'
+input:
+  pay_frequency: weekly
+  gross_wages: '450.00'
+  state:
+  - jurisdiction: US-NC
+    filing_status: single_married_surviving_spouse
+    allowances: 2
+    additional_withholding: '0'
+expect:
+  state_withholding: '4.00'
