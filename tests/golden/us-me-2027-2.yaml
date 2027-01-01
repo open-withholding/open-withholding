@@ -1,0 +1,15 @@
+source:
+  document: Maine Withholding Tables for Individual Income Tax (2027)
+  page: 7
+  example: 'Example 2: single employee paid $1,200/week, 2 allowances'
+as_of: '2027-06-15'
+input:
+  pay_frequency: weekly
+  gross_wages: '1200'
+  state:
+  - jurisdiction: US-ME
+    filing_status: single
+    allowances: 2
+    additional_withholding: '0'
+expect:
+  state_withholding: '44'

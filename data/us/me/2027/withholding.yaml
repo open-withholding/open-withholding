@@ -1,0 +1,49 @@
+schema_version: '0.1'
+jurisdiction: US-ME
+tax: state_income_withholding
+effective_from: '2027-01-01'
+effective_to: null
+supersedes: data/us/me/2026/withholding.yaml
+source:
+  document: Maine Withholding Tables for Individual Income Tax (2027)
+  url: https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/27_wh_tab_instr.pdf
+  retrieved: '2027-01-01'
+  sha256: 34519db75d30fe542014e14770df76510cdce47d3d4b8d5c77bc88d0f9a7df4f
+  notes: Extracted by pipeline; pages per PR body
+method: annualized_percentage_phaseout
+rounding:
+  to: '1.00'
+  mode: nearest
+  intermediate: none
+params:
+  deduction_phaseout:
+    single:
+      maximum: '13750'
+      phase_start: '105400'
+      phase_rate: '0.183333'
+    married:
+      maximum: '30350'
+      phase_start: '210850'
+      phase_rate: '0.202333'
+  exemption_amount: '5450'
+  brackets:
+    single:
+    - over: '0'
+      rate: '0.0580'
+      base: '0'
+    - over: '28250'
+      rate: '0.0675'
+      base: '1639'
+    - over: '66850'
+      rate: '0.0715'
+      base: '4245'
+    married:
+    - over: '0'
+      rate: '0.0580'
+      base: '0'
+    - over: '56500'
+      rate: '0.0675'
+      base: '3277'
+    - over: '133750'
+      rate: '0.0715'
+      base: '8491'
