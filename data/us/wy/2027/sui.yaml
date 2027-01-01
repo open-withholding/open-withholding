@@ -1,0 +1,25 @@
+schema_version: '0.2'
+jurisdiction: US-WY
+tax: state_unemployment_insurance
+effective_from: '2027-01-01'
+effective_to: null
+supersedes: data/us/wy/2026/sui.yaml
+sources:
+- document: WY DWS Unemployment Taxable Wage Base page (HTML)
+  url: https://dws.wyo.gov/dws-division/unemployment-insurance/wyui/unemployment-taxable-wage-base/
+  retrieved: '2027-01-01'
+  sha256: a739dada703bcdf256d2d551875f1fa02082c2845e1dce6b47d71d7fbc373ac3
+  notes: Extracted by pipeline; pages per PR body
+- document: WY DWS Unemployment Tax Rates page (HTML)
+  url: https://dws.wyo.gov/dws-division/unemployment-insurance/employers/unemployment-tax-rates/
+  retrieved: '2027-01-01'
+  sha256: e30f2b1c7f570ff026283910188cd2b82da34f9d6740c342decfca1bfe648cc5
+method: sui
+rounding:
+  to: '0.01'
+  mode: nearest
+  intermediate: none
+params:
+  wage_base: '34900'
+  new_employer_rate: null
+  rate_range: null
