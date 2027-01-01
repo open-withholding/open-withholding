@@ -1,0 +1,29 @@
+schema_version: '0.2'
+jurisdiction: US-RI
+tax: state_disability_insurance
+effective_from: '2027-01-01'
+effective_to: null
+supersedes: data/us/ri/2026/sdi.yaml
+sources:
+- document: 'RI DLT press release: Tax Rates for Unemployment Insurance and Temporary Disability Insurance
+    for the target year (HTML; year-specific URL, bump annually)'
+  url: https://dlt.ri.gov/press-releases/2026-tax-rates-unemployment-insurance-and-temporary-disability-insurance
+  retrieved: '2027-01-01'
+  sha256: 28365785124dc5b31c32ea7336262733abcc13495982eef49f7013cc976a8c1e
+  notes: Extracted by pipeline; pages per PR body
+- document: RI DLT Employer Tax Unit page (HTML)
+  url: https://dlt.ri.gov/employers/employer-tax-unit
+  retrieved: '2027-01-01'
+  sha256: c2d527862c05b73b03b221d4719e00f210e57deaf2b50111983765db18da88fa
+method: sdi
+rounding:
+  to: '0.01'
+  mode: nearest
+  intermediate: none
+params:
+  wage_definition: fica
+  components:
+  - name: TDI
+    rate: '0.012'
+    employee_share: '1'
+    wage_base: '100000'
