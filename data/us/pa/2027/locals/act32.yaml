@@ -1,0 +1,31 @@
+schema_version: '0.1'
+kind: registry
+registry: pa_act32
+jurisdiction: US-PA
+tax: local_income_withholding
+effective_from: '2027-01-01'
+effective_to: null
+source:
+  document: Pennsylvania DCED Municipal Statistics — Official EIT / PIT Tax Register (Act 32), all municipalities
+    with collectors (Excel export) (2027)
+  url: https://apps.dced.pa.gov/munstats-public/ReportToPdf.aspx?report=EitWithCollector_Dyn_Excel&paramList=O;2027
+  retrieved: '2027-01-01'
+  sha256: 2fdc8c95a981973215dde59c76b8faabdc9ac21d38af53a5039e07fff0c5863d
+  notes: Imported by pipeline/registry_import.py (deterministic read of the DCED register; percents converted
+    to fractions); rows carry DCED's own effective dates — the register prints current rates only, so
+    a row effective mid-year reflects its post-change rate for the whole year
+method: resident_nonresident_flat_rate
+rounding:
+  to: '0.01'
+  mode: nearest
+  intermediate: none
+expansion:
+  file: act32.csv
+  sha256: 216bb66e4b81d5258481da4aead30a304c4b5504e1a215313a1f83aa4b84753c
+  key: psd_code
+  jurisdiction: US-PA-PSD-{psd_code}
+  params:
+    resident_rate: total_resident_rate
+    nonresident_rate: municipal_nonresident_eit
+  rows: 2617
+  expanded_rows: 2547
