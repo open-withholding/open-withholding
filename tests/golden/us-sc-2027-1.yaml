@@ -1,0 +1,16 @@
+source:
+  document: WH-1603F, Formula for Computing South Carolina Withholding Tax (2027)
+  page: 1
+  example: $1,000 per week, 3 allowances; annualized to $52,000, taxable income $41,500, annual tax $1,550.35,
+    weekly $29.81
+as_of: '2027-06-15'
+input:
+  pay_frequency: weekly
+  gross_wages: '1000'
+  state:
+  - jurisdiction: US-SC
+    filing_status: all
+    allowances: 3
+    additional_withholding: '0'
+expect:
+  state_withholding: '29.81'
