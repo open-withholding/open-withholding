@@ -1,0 +1,16 @@
+source:
+  document: Form 4282, Employer's Tax Guide (2027)
+  page: 13
+  example: 'Missouri Withholding Formula Example: married (spouse works), annual gross $35,000, std deduction
+    $16,600, taxable $18,400; annual tax $679.83 / 12 = $57.00 monthly'
+as_of: '2027-06-15'
+input:
+  pay_frequency: monthly
+  gross_wages: '2916.67'
+  state:
+  - jurisdiction: US-MO
+    filing_status: married_spouse_works
+    allowances: 0
+    additional_withholding: '0'
+expect:
+  state_withholding: '57.00'
