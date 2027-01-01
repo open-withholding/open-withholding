@@ -1,0 +1,31 @@
+schema_version: '0.2'
+jurisdiction: US-WA
+tax: state_unemployment_insurance
+effective_from: '2027-01-01'
+effective_to: null
+supersedes: data/us/wa/2026/sui.yaml
+sources:
+- document: ESD tax rates for employers — rate-class table for the target year (PDF)
+  url: https://esd.wa.gov/media/pdf/5526/2026-unemployment-tax-rates-employerspdf
+  retrieved: '2027-01-01'
+  sha256: 28a5a99266e0d76d0785191d6d3ec493739e9012204f0ca1c36d5fa384869873
+  notes: Extracted by pipeline; pages per PR body
+- document: ESD How we determine tax rates (HTML)
+  url: https://esd.wa.gov/employer-requirements/unemployment-taxes/how-we-determine-tax-rates
+  retrieved: '2027-01-01'
+  sha256: 965d6db69ea694fecbec70de2b2830d28fc3d7d7f15ffce560ff0cc22587f924
+- document: 'ESD news release: new average annual wage estimates (taxable wage base) (HTML)'
+  url: https://esd.wa.gov/about-us/news-release/2026/new-average-annual-wage-estimates-adjust-unemployment-insurance-and-paid-leave-benefits
+  retrieved: '2027-01-01'
+  sha256: 3c43bd94f633f323d309dd114ea735c64336e8e93d59cfbfa6362b4fba19b6c9
+method: sui
+rounding:
+  to: '0.01'
+  mode: nearest
+  intermediate: none
+params:
+  wage_base: '82000'
+  new_employer_rate: null
+  rate_range:
+    min: '0.0024'
+    max: '0.0600'
