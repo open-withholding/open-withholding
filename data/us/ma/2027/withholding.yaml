@@ -1,0 +1,71 @@
+schema_version: '0.1'
+jurisdiction: US-MA
+tax: state_income_withholding
+effective_from: '2027-01-01'
+effective_to: null
+supersedes: data/us/ma/2026/withholding.yaml
+source:
+  document: Circular M, Massachusetts Income Tax Withholding Tables (2027)
+  url: https://www.mass.gov/doc/draft-massachusetts-circular-m-income-tax-withholding-tables-at-50-effective-january-1-2027/download
+  retrieved: '2027-01-01'
+  sha256: dbc307e15b643176f8b39401bc107e5e76caf164840c9e937395f32f353dee07
+  notes: Extracted by pipeline; pages per PR body
+method: custom
+custom_implementation: custom/us_ma
+rounding:
+  to: '0.01'
+  mode: nearest
+  intermediate: none
+params:
+  retirement_deduction_cap: '2000'
+  exemption_factors:
+    weekly:
+      claiming_one: '85'
+      per_exemption: '19'
+      plus: '66'
+    biweekly:
+      claiming_one: '169'
+      per_exemption: '38'
+      plus: '131'
+    semimonthly:
+      claiming_one: '183'
+      per_exemption: '42'
+      plus: '141'
+    monthly:
+      claiming_one: '367'
+      per_exemption: '83'
+      plus: '284'
+    daily:
+      claiming_one: '12'
+      per_exemption: '3'
+      plus: '9'
+    annually:
+      claiming_one: '4400'
+      per_exemption: '1000'
+      plus: '3400'
+  brackets:
+  - over: '0'
+    rate: '0.05'
+  - over: '1143700'
+    rate: '0.09'
+  hoh_tax_value:
+    weekly: '2.31'
+    biweekly: '4.62'
+    semimonthly: '5.00'
+    monthly: '10.00'
+    daily: '0.33'
+    annually: '120.00'
+  blindness_tax_value:
+    weekly: '2.12'
+    biweekly: '4.23'
+    semimonthly: '4.58'
+    monthly: '9.17'
+    daily: '0.30'
+    annually: '110.00'
+  low_income_floor:
+    weekly: '154'
+    biweekly: '308'
+    semimonthly: '333'
+    monthly: '667'
+    daily: '22'
+    annually: '8000'
