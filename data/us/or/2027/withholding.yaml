@@ -1,0 +1,106 @@
+schema_version: '0.1'
+jurisdiction: US-OR
+tax: state_income_withholding
+effective_from: '2027-01-01'
+effective_to: null
+supersedes: data/us/or/2026/withholding.yaml
+source:
+  document: 150-206-436, Oregon Withholding Tax Formulas (2027)
+  url: https://www.oregon.gov/dor/forms/FormsPubs/withholding-tax-formulas_206-436_2027.pdf
+  retrieved: '2027-01-01'
+  sha256: 9b609f85ce74abd8e33b9dd572360857a516961cb948605152164c780dcfbea1
+  notes: Extracted by pipeline; pages per PR body
+method: custom
+custom_implementation: custom/us_or
+rounding:
+  to: '1.00'
+  mode: nearest
+  intermediate: annual
+params:
+  credit_per_allowance: '272'
+  statuses:
+    single:
+      allowance_zero_above: '100000'
+      fed_subtraction_phaseout:
+      - at_least: '0'
+        cap: '9000'
+      - at_least: '125000'
+        cap: '7200'
+      - at_least: '130000'
+        cap: '5400'
+      - at_least: '135000'
+        cap: '3600'
+      - at_least: '140000'
+        cap: '1800'
+      - at_least: '145000'
+        cap: '0'
+    married:
+      allowance_zero_above: '200000'
+      fed_subtraction_phaseout:
+      - at_least: '0'
+        cap: '9000'
+      - at_least: '250000'
+        cap: '7200'
+      - at_least: '260000'
+        cap: '5400'
+      - at_least: '270000'
+        cap: '3600'
+      - at_least: '280000'
+        cap: '1800'
+      - at_least: '290000'
+        cap: '0'
+  status_groups:
+    single_under_3:
+      standard_deduction: '3000'
+      wage_tiers:
+      - wages_at_least: '0'
+        formulas:
+        - at_least: '0'
+          base: '272'
+          rate: '0.0475'
+          excess_over: '0'
+        - at_least: '4700'
+          base: '495'
+          rate: '0.0675'
+          excess_over: '4700'
+        - at_least: '11750'
+          base: '971'
+          rate: '0.0875'
+          excess_over: '11750'
+      - wages_at_least: '50000'
+        formulas:
+        - at_least: '38000'
+          base: '699'
+          rate: '0.0875'
+          excess_over: '11750'
+        - at_least: '125000'
+          base: '10608'
+          rate: '0.099'
+          excess_over: '125000'
+    married_or_single_3plus:
+      standard_deduction: '6000'
+      wage_tiers:
+      - wages_at_least: '0'
+        formulas:
+        - at_least: '0'
+          base: '272'
+          rate: '0.0475'
+          excess_over: '0'
+        - at_least: '9400'
+          base: '719'
+          rate: '0.0675'
+          excess_over: '9400'
+        - at_least: '23500'
+          base: '1671'
+          rate: '0.0875'
+          excess_over: '23500'
+      - wages_at_least: '50000'
+        formulas:
+        - at_least: '35000'
+          base: '1399'
+          rate: '0.0875'
+          excess_over: '23500'
+        - at_least: '250000'
+          base: '21218'
+          rate: '0.099'
+          excess_over: '250000'
