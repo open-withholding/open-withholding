@@ -510,7 +510,7 @@
         "changed_at": "2026-12-23",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Fri, 01 Jan 2027 17:18:10 GMT",
+        "last_modified": "Fri, 01 Jan 2027 17:24:47 GMT",
         "sha256": "e01907b75a85e73d5369a6b8e6298991722de82a38afb8a094bc32925e590a5d",
         "url": "https://labor.hawaii.gov/ui/contribution-rates-explained/"
       },
@@ -518,7 +518,7 @@
         "changed_at": "2026-12-23",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Fri, 01 Jan 2027 17:18:09 GMT",
+        "last_modified": "Fri, 01 Jan 2027 17:24:45 GMT",
         "sha256": "6efddc570fd0a3faeb46a538b9a5baa32339980e7eaf7b3c7f230e62ff183a3d",
         "url": "https://labor.hawaii.gov/ui/tax-rate-schedule-and-weekly-benefit-amount/"
       }
@@ -1959,7 +1959,7 @@
         "changed_at": "2026-12-10",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Fri, 01 Jan 2027 17:18:28 GMT",
+        "last_modified": "Fri, 01 Jan 2027 17:25:03 GMT",
         "sha256": "75cd1b6201e6158b78dd238b67c4debc2e64c7705eb59d2722677e7568bbc001",
         "url": "https://www.oregon.gov/employ/businesses/pages/current-tax-rate.aspx"
       },
@@ -2012,9 +2012,9 @@
     "documents": {
       "L&I Yearly Tax Highlights (HTML)": {
         "changed_at": "2026-12-23",
-        "etag": "\"48023-663fc1913edca\"",
+        "etag": "\"48023-66403687a67e9\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Fri, 01 Jan 2027 06:17:43 GMT",
+        "last_modified": "Fri, 01 Jan 2027 15:01:00 GMT",
         "sha256": "1ebc15539945419b049853f9a166366e3f6c2b48cc75e02fce166d89f73e47cf",
         "url": "https://www.pa.gov/agencies/dli/resources/for-employers-and-educators/how-to-file/uc-tax/yearly-tax-highlights"
       },
@@ -2034,17 +2034,17 @@
     "documents": {
       "L&I Employee Withholding page (HTML)": {
         "changed_at": "2026-12-23",
-        "etag": "\"3a712-663fd613406a0\"",
+        "etag": "\"3a712-663fcebc3f9ab\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Fri, 01 Jan 2027 07:49:28 GMT",
+        "last_modified": "Fri, 01 Jan 2027 07:16:38 GMT",
         "sha256": "7d52567cf920734263fc5b531c3a7e8344f042bc63ab09daada52c3517dca25c",
         "url": "https://www.pa.gov/agencies/dli/resources/for-employers-and-educators/how-to-file/uc-tax/employee-withholding"
       },
       "L&I Yearly Tax Highlights (HTML)": {
         "changed_at": "2026-12-23",
-        "etag": "\"48023-663fc1913edca\"",
+        "etag": "\"48023-66403687a67e9\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Fri, 01 Jan 2027 06:17:43 GMT",
+        "last_modified": "Fri, 01 Jan 2027 15:01:00 GMT",
         "sha256": "1ebc15539945419b049853f9a166366e3f6c2b48cc75e02fce166d89f73e47cf",
         "url": "https://www.pa.gov/agencies/dli/resources/for-employers-and-educators/how-to-file/uc-tax/yearly-tax-highlights"
       }
@@ -2296,7 +2296,7 @@
         "changed_at": "2027-01-01",
         "etag": "W/\"b7360feec0bdb4a431c12f5d03fcea63-gzip\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Fri, 01 Jan 2027 16:52:28 GMT",
+        "last_modified": "Fri, 01 Jan 2027 17:25:01 GMT",
         "sha256": "0015736bd21e1342e4c9db88af7e55f0ad888b259580ec65c3749b520525beb8",
         "url": "https://labor.vermont.gov/press-release/vermont-department-labor-announces-unemployment-insurance-taxable-wage-base-2026"
       }
@@ -2424,7 +2424,7 @@
         "changed_at": "2027-01-01",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Fri, 01 Jan 2027 17:18:27 GMT",
+        "last_modified": "Fri, 01 Jan 2027 17:25:03 GMT",
         "sha256": "6e2ce13c68534dfe9903eee62f0168a026779c908fad8836b2e1cc5e9465eea0",
         "url": "https://dws.wyo.gov/dws-division/unemployment-insurance/employers/unemployment-tax-rates/"
       },
@@ -2432,7 +2432,7 @@
         "changed_at": "2027-01-01",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Fri, 01 Jan 2027 17:18:27 GMT",
+        "last_modified": "Fri, 01 Jan 2027 17:25:03 GMT",
         "sha256": "83026ce2be22de41d2fff2e6e49f33e4a1865cba828a7c1ef0aea8a92a9fd4dd",
         "url": "https://dws.wyo.gov/dws-division/unemployment-insurance/wyui/unemployment-taxable-wage-base/"
       }
