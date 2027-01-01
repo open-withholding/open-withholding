@@ -1,0 +1,28 @@
+schema_version: '0.1'
+jurisdiction: US-OH
+tax: state_unemployment_insurance
+effective_from: '2027-01-01'
+effective_to: null
+supersedes: data/us/oh/2026/sui.yaml
+source:
+  document: Ohio ODJFS — Unemployment Insurance Rate Details (annual rate summary) (2027)
+  url: https://dam.assets.ohio.gov/image/upload/jfs.ohio.gov/ouio/uctax/2027RateDetails.pdf
+  retrieved: '2027-01-01'
+  sha256: 040e36316114a3b56aa2d7dbacc954ab7191a36fea2c79fdbda89d8e338185fe
+  notes: Extracted by pipeline; pages per PR body
+method: sui
+rounding:
+  to: '0.01'
+  mode: nearest
+  intermediate: none
+params:
+  wage_base: '9000'
+  new_employer_rate: '0.0270'
+  rate_range:
+    min: '0.0030'
+    max: '0.0990'
+  new_employer_rate_construction: '0.0530'
+  surtaxes:
+  - name: Technology & Customer Service Fee
+    rate: '0.0015'
+    wage_base: '9000'
