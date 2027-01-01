@@ -1,0 +1,30 @@
+schema_version: '0.1'
+jurisdiction: US-MA
+tax: state_disability_insurance
+effective_from: '2027-01-01'
+effective_to: null
+supersedes: data/us/ma/2026/sdi.yaml
+source:
+  document: Mass.gov PFML contribution rates page (HTML) (2027)
+  url: https://www.mass.gov/info-details/family-and-medical-leave-contribution-rates-for-employers
+  retrieved: '2027-01-01'
+  sha256: cf6332259bef5b038b0d1b3591dfc58fb88fb4b9e462864e1e456f8496111f66
+  notes: Extracted by pipeline; pages per PR body
+method: sdi
+rounding:
+  to: '0.01'
+  mode: nearest
+  intermediate: none
+params:
+  wage_definition: fica
+  components:
+  - name: family
+    rate: '0.0028'
+    employee_share: '1'
+    wage_base:
+      ref: federal.social_security_wage_base
+  - name: medical
+    rate: '0.0018'
+    employee_share: '1'
+    wage_base:
+      ref: federal.social_security_wage_base
