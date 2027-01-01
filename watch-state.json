@@ -1,43 +1,43 @@
 {
   "us-ak-sui": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "Alaska {year} UI Tax Rates for Experienced Employers (HTML)": {
-        "changed_at": "2026-11-19",
-        "etag": "\"76f3644fb677dd1:0\"",
+        "changed_at": "2027-01-01",
+        "etag": "\"b8395e9da8cdd1:0\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Wed, 18 Nov 2026 23:41:19 GMT",
-        "sha256": "901960cbbbb8f028089c8fabe6a93354bb033b8f3eed7246c09f295813750188",
-        "url": "https://labor.alaska.gov/estax/2026-experience-rates.html"
+        "last_modified": "Tue, 15 Dec 2026 21:19:57 GMT",
+        "sha256": "60e5a3f2ffefd854f7176d7946fbb397a348de9f53c39f32fba007163bc324c3",
+        "url": "https://labor.alaska.gov/estax/2027-experience-rates.html"
       },
       "Alaska {year} UI Tax Rates for New (Industry) Employers (HTML)": {
-        "changed_at": null,
-        "etag": "\"a2c5f8252a30dd1:0\"",
+        "changed_at": "2027-01-01",
+        "etag": "\"b4fde474db8cdd1:0\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Wed, 19 Aug 2026 22:29:07 GMT",
-        "sha256": "44aafb747647e6304901ffe3c649f9993eb09fb25b48c1daa10195f4aebf98b6",
-        "url": "https://labor.alaska.gov/estax/2026-industry-rates.html"
+        "last_modified": "Tue, 15 Dec 2026 21:30:07 GMT",
+        "sha256": "1136d386f38741e27f81e11a9274b454ed55433886cee49db07de29c1a2bb317",
+        "url": "https://labor.alaska.gov/estax/2027-industry-rates.html"
       }
     },
     "first_seen": "2026-10-30"
   },
   "us-ak-sui-employee": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "Alaska {year} UI Tax Rates for Experienced Employers (HTML)": {
-        "changed_at": "2026-11-19",
-        "etag": "\"76f3644fb677dd1:0\"",
+        "changed_at": "2027-01-01",
+        "etag": "\"b8395e9da8cdd1:0\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Wed, 18 Nov 2026 23:41:19 GMT",
-        "sha256": "901960cbbbb8f028089c8fabe6a93354bb033b8f3eed7246c09f295813750188",
-        "url": "https://labor.alaska.gov/estax/2026-experience-rates.html"
+        "last_modified": "Tue, 15 Dec 2026 21:19:57 GMT",
+        "sha256": "60e5a3f2ffefd854f7176d7946fbb397a348de9f53c39f32fba007163bc324c3",
+        "url": "https://labor.alaska.gov/estax/2027-experience-rates.html"
       }
     },
     "first_seen": "2026-10-30"
   },
   "us-al-supplemental": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"696fa61e-a9907\"",
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
@@ -47,7 +47,7 @@
   },
   "us-al-whbooklet": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"696fa61e-a9907\"",
     "first_seen": "2026-10-28",
     "hash_scheme": "text-v1",
@@ -57,7 +57,7 @@
   },
   "us-ar-formula": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": null,
     "first_seen": "2026-10-28",
     "hash_scheme": "text-v1",
@@ -67,7 +67,7 @@
   },
   "us-ar-supplemental": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": null,
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
@@ -76,37 +76,37 @@
     "url": "https://www.dfa.arkansas.gov/wp-content/uploads/Withholding-Tax-Formula.pdf"
   },
   "us-az-a4": {
-    "changed_at": null,
-    "checked_at": "2026-12-31",
-    "etag": "\"697cd730-2f211\"",
+    "changed_at": "2027-01-01",
+    "checked_at": "2027-01-01",
+    "etag": "\"6b22fddf-3b4a5\"",
     "first_seen": "2026-10-28",
     "hash_scheme": "text-v1",
-    "last_modified": "Fri, 30 Jan 2026 16:07:12 GMT",
-    "sha256": "80a6c71c702824d80d9505575257bb052574a5b1cef17dd3da486c7bfe6b4b54",
-    "url": "https://azdor.gov/sites/default/files/document/FORMS_WITHHOLDING_2026_A-4_f.pdf"
+    "last_modified": "Wed, 16 Dec 2026 21:08:47 GMT",
+    "sha256": "2795f678d81f28c07a730321993d9c33287f5001662f5e9938de255d447856ca",
+    "url": "https://azdor.gov/sites/default/files/document/FORMS_WITHHOLDING_2027_A-4_f.pdf"
   },
   "us-az-supplemental": {
-    "changed_at": null,
-    "checked_at": "2026-12-31",
-    "etag": "\"697cd730-2f211\"",
+    "changed_at": "2027-01-01",
+    "checked_at": "2027-01-01",
+    "etag": "\"6b22fddf-3b4a5\"",
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
-    "last_modified": "Fri, 30 Jan 2026 16:07:12 GMT",
-    "sha256": "80a6c71c702824d80d9505575257bb052574a5b1cef17dd3da486c7bfe6b4b54",
-    "url": "https://azdor.gov/sites/default/files/document/FORMS_WITHHOLDING_2026_A-4_f.pdf"
+    "last_modified": "Wed, 16 Dec 2026 21:08:47 GMT",
+    "sha256": "2795f678d81f28c07a730321993d9c33287f5001662f5e9938de255d447856ca",
+    "url": "https://azdor.gov/sites/default/files/document/FORMS_WITHHOLDING_2027_A-4_f.pdf"
   },
   "us-ca-methb": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"1DCB17203A7F800\"",
     "first_seen": "2026-10-28",
     "hash_scheme": "text-v1",
     "last_modified": "Wed, 11 Mar 2026 16:13:36 GMT",
     "sha256": "145b570a333f22ff0b4c230ef8ee04bd6f5dc89f8351eb134754b4820f6c7047",
-    "url": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/26methb.pdf"
+    "url": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/27methb.pdf"
   },
   "us-ca-sdi": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "EDD DE 201, California Payroll Taxes for the year (PDF; unversioned URL serves the current edition)": {
         "changed_at": null,
@@ -128,7 +128,7 @@
     "first_seen": "2026-10-29"
   },
   "us-ca-sui": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "EDD DE 201, California Payroll Taxes for the year (PDF; unversioned URL serves the current edition)": {
         "changed_at": null,
@@ -151,17 +151,17 @@
   },
   "us-ca-supplemental": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"1DCB17203A7F800\"",
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
     "last_modified": "Wed, 11 Mar 2026 16:13:36 GMT",
     "sha256": "145b570a333f22ff0b4c230ef8ee04bd6f5dc89f8351eb134754b4820f6c7047",
-    "url": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/26methb.pdf"
+    "url": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/27methb.pdf"
   },
   "us-co-dr1098": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": null,
     "first_seen": "2026-10-29",
     "hash_scheme": "text-v1",
@@ -170,13 +170,13 @@
     "url": "https://tax.colorado.gov/sites/tax/files/documents/DR_1098_2024.pdf"
   },
   "us-co-famli": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "famli.colorado.gov employers page (HTML)": {
         "changed_at": "2026-12-21",
-        "etag": "W/\"1798680518\"",
+        "etag": "W/\"1798750400\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Thu, 31 Dec 2026 01:28:38 GMT",
+        "last_modified": "Thu, 31 Dec 2026 20:53:20 GMT",
         "sha256": "139aba38d6e9f69c4a8488debef5d90445c3d21da4a7dfc70612146cbcb20b9d",
         "url": "https://famli.colorado.gov/employers"
       }
@@ -184,21 +184,21 @@
     "first_seen": "2026-10-29"
   },
   "us-co-sui": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "CDLE Introductory Rates page (HTML)": {
         "changed_at": "2026-12-28",
-        "etag": "W/\"1798741460\"",
+        "etag": "W/\"1798759467\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Thu, 31 Dec 2026 18:24:20 GMT",
+        "last_modified": "Thu, 31 Dec 2026 23:24:27 GMT",
         "sha256": "9c71b98916a8f84fae2aefbed4757b5c00a4268118f4a87bb2799e3d6e4c1060",
         "url": "https://cdle.colorado.gov/employers/unemployment-insurance-premiums/introductory-rates"
       },
       "CDLE Premium Rates page (HTML)": {
         "changed_at": "2026-12-30",
-        "etag": "W/\"1798741511\"",
+        "etag": "W/\"1798761146\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Thu, 31 Dec 2026 18:25:11 GMT",
+        "last_modified": "Thu, 31 Dec 2026 23:52:26 GMT",
         "sha256": "5b69f4594fcd33d95d36bb6887e55f972fa271c9a841b8a36ce9be869a96c7b3",
         "url": "https://cdle.colorado.gov/employers/unemployment-insurance-premiums/premium-rates"
       }
@@ -207,7 +207,7 @@
   },
   "us-co-supplemental": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"6a44101e-5ab84\"",
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
@@ -216,7 +216,7 @@
     "url": "https://tax.colorado.gov/sites/tax/files/documents/DR_1098_2024.pdf"
   },
   "us-ct-sui": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "CTDOL information on unemployment tax rate for the calendar year (HTML)": {
         "changed_at": "2026-12-07",
@@ -227,11 +227,11 @@
         "url": "https://portal.ct.gov/dol/divisions/unemployment-insurance-tax/information-on-unemployment-tax-rate-for-calendar-year-2026"
       },
       "CTDOL knowledge base: tax rates and taxable wage base by year (HTML)": {
-        "changed_at": "2026-12-31",
+        "changed_at": "2027-01-01",
         "etag": null,
         "hash_scheme": "text-v1",
         "last_modified": null,
-        "sha256": "d01d4af1d8083d2f6d95678ff3e1187859cee1d5d5cdb0f9dd75065adc439c91",
+        "sha256": "2efd2ac704e8b047da9c090ace9eff1587c243535b6c15ac8d5554781a28033e",
         "url": "https://portal.ct.gov/dol/knowledge-base/articles/unemployment-taxes/tax-rates-and-taxable-wage-base"
       }
     },
@@ -239,7 +239,7 @@
   },
   "us-ct-supplemental": {
     "changed_at": "2026-12-16",
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "4dd8d114709449e89aac80ead85b477d",
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
@@ -249,7 +249,7 @@
   },
   "us-ct-tpg211": {
     "changed_at": "2026-12-16",
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "4dd8d114709449e89aac80ead85b477d",
     "first_seen": "2026-10-28",
     "hash_scheme": "text-v1",
@@ -258,7 +258,7 @@
     "url": "https://portal.ct.gov/-/media/drs/forms/2026/wth/tpg-211_1226.pdf?rev=28ebdb064a7f45cbaa497a29be68d4ae&hash=E16EAE19727D6CCE2E5F55E978052484"
   },
   "us-dc-fr230": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "FR-230, Income Tax Withholding Instructions and Tables (2018)": {
         "changed_at": null,
@@ -294,7 +294,7 @@
     }
   },
   "us-dc-supplemental": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "FR-230, Income Tax Withholding Instructions and Tables (2018)": {
         "changed_at": null,
@@ -324,7 +324,7 @@
     "first_seen": "2026-11-03"
   },
   "us-de-employers-guide": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "Employer's Guide, Section 17 Percentage Method Formula (HTML)": {
         "changed_at": "2026-12-22",
@@ -347,7 +347,7 @@
   },
   "us-de-paid-leave": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"70ea5-6469edbaf47af\"",
     "first_seen": "2026-10-29",
     "hash_scheme": "text-v1",
@@ -356,21 +356,21 @@
     "url": "https://laborfiles.delaware.gov/main/pfl/Employer_and_TPAs_Guide_to_DPL.pdf"
   },
   "us-de-sui": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "Delaware DOL UI Employer Services page (HTML)": {
-        "changed_at": "2026-12-23",
+        "changed_at": "2027-01-01",
         "etag": null,
         "hash_scheme": "text-v1",
         "last_modified": null,
-        "sha256": "11744b95a596244b8971ea2f34d3e2c61fa86ef3cd9f9199d80b962bdb8e7126",
+        "sha256": "1bce49eb9c6e72027c22831f780e84ff61bd1415e01daf3f143774b19cc16424",
         "url": "https://labor.delaware.gov/divisions/unemployment-insurance/employer-services/"
       }
     },
     "first_seen": "2026-10-31"
   },
   "us-de-supplemental": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "Employer's Guide, Section 17 Percentage Method Formula (HTML)": {
         "changed_at": "2026-12-22",
@@ -393,7 +393,7 @@
   },
   "us-federal-p15": {
     "changed_at": "2026-12-16",
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": null,
     "first_seen": "2026-10-28",
     "hash_scheme": "text-v1",
@@ -403,7 +403,7 @@
   },
   "us-federal-p15-futa": {
     "changed_at": "2026-12-16",
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": null,
     "first_seen": "2026-10-28",
     "hash_scheme": "text-v1",
@@ -413,7 +413,7 @@
   },
   "us-federal-p15-supplemental": {
     "changed_at": "2026-12-16",
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": null,
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
@@ -423,7 +423,7 @@
   },
   "us-federal-p15t": {
     "changed_at": "2026-12-10",
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": null,
     "first_seen": "2026-10-28",
     "hash_scheme": "text-v1",
@@ -432,7 +432,7 @@
     "url": "https://www.irs.gov/pub/irs-pdf/p15t.pdf"
   },
   "us-fl-sui": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "Florida DOR Reemployment Tax Rate Information page (HTML)": {
         "changed_at": "2026-11-17",
@@ -455,15 +455,15 @@
   },
   "us-ga-employers-guide": {
     "changed_at": "2026-11-16",
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": null,
     "hash_scheme": "text-v1",
     "last_modified": "Mon, 16 Nov 2026 17:39:03 GMT",
     "sha256": "d63c2828c91a0aaa0d3c80e9e97b13f173aee00573d77c2e3cb54895c481ea58",
-    "url": "https://dor.georgia.gov/document/document/2026-employers-tax-guide-updated-september-2026/download"
+    "url": "https://dor.georgia.gov/document/document/2027-employers-tax-guide/download"
   },
   "us-ga-sui": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "Georgia DOL Employer Handbook DOL-224 (PDF)": {
         "changed_at": "2026-12-15",
@@ -486,17 +486,17 @@
   },
   "us-ga-supplemental": {
     "changed_at": "2026-11-16",
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": null,
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
     "last_modified": "Mon, 16 Nov 2026 17:39:03 GMT",
     "sha256": "d63c2828c91a0aaa0d3c80e9e97b13f173aee00573d77c2e3cb54895c481ea58",
-    "url": "https://dor.georgia.gov/document/document/2026-employers-tax-guide-updated-september-2026/download"
+    "url": "https://dor.georgia.gov/document/document/2027-employers-tax-guide/download"
   },
   "us-hi-bookleta": {
     "changed_at": "2026-12-31",
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"15f82c9-6636571d69940\"",
     "hash_scheme": "text-v1",
     "last_modified": "Thu, 24 Dec 2026 18:33:33 GMT",
@@ -504,13 +504,13 @@
     "url": "https://files.hawaii.gov/tax/news/pubs/26BkltA.pdf"
   },
   "us-hi-sui": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "DLIR Contribution Rates Explained (HTML)": {
         "changed_at": "2026-12-23",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Thu, 31 Dec 2026 18:38:30 GMT",
+        "last_modified": "Fri, 01 Jan 2027 00:21:51 GMT",
         "sha256": "e01907b75a85e73d5369a6b8e6298991722de82a38afb8a094bc32925e590a5d",
         "url": "https://labor.hawaii.gov/ui/contribution-rates-explained/"
       },
@@ -518,7 +518,7 @@
         "changed_at": "2026-12-23",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Thu, 31 Dec 2026 18:38:28 GMT",
+        "last_modified": "Fri, 01 Jan 2027 00:21:50 GMT",
         "sha256": "6efddc570fd0a3faeb46a538b9a5baa32339980e7eaf7b3c7f230e62ff183a3d",
         "url": "https://labor.hawaii.gov/ui/tax-rate-schedule-and-weekly-benefit-amount/"
       }
@@ -527,7 +527,7 @@
   },
   "us-hi-supplemental": {
     "changed_at": "2026-12-31",
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"15f82c9-6636571d69940\"",
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
@@ -537,7 +537,7 @@
   },
   "us-hi-tdi": {
     "changed_at": "2026-12-03",
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"afb48b585e052499b3cfee61f1ae262d\"",
     "first_seen": "2026-10-29",
     "hash_scheme": "text-v1",
@@ -547,7 +547,7 @@
   },
   "us-ia-formula": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": null,
     "first_seen": "2026-10-28",
     "hash_scheme": "text-v1",
@@ -556,7 +556,7 @@
     "url": "https://revenue.iowa.gov/media/53/download?inline="
   },
   "us-ia-sui": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "IWD Unemployment Insurance Employer Handbook for the year (PDF)": {
         "changed_at": null,
@@ -579,7 +579,7 @@
   },
   "us-ia-supplemental": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": null,
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
@@ -588,7 +588,7 @@
     "url": "https://revenue.iowa.gov/media/53/download?inline="
   },
   "us-id-epb00744": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "Computing withholding page with Idaho Child Tax Credit Allowance Table (ICTCAT)": {
         "changed_at": "2026-12-17",
@@ -610,7 +610,7 @@
     "first_seen": "2026-11-03"
   },
   "us-id-sui": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "Idaho DOL tax rate class array for the year (PDF)": {
         "changed_at": null,
@@ -632,7 +632,7 @@
     "first_seen": "2026-10-31"
   },
   "us-id-supplemental": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "Computing withholding page with Idaho Child Tax Credit Allowance Table (ICTCAT)": {
         "changed_at": "2026-12-17",
@@ -655,7 +655,7 @@
   },
   "us-il-700t": {
     "changed_at": "2026-12-18",
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": null,
     "first_seen": "2026-10-28",
     "hash_scheme": "text-v1",
@@ -665,17 +665,17 @@
   },
   "us-il-sui": {
     "changed_at": "2026-11-03",
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": null,
     "first_seen": "2026-10-28",
     "hash_scheme": "text-v1",
     "last_modified": "Tue, 03 Nov 2026 01:50:15 GMT",
     "sha256": "cba5c4d590da76e4526cb900a9161baab967cf50524aa392532d7a03c7c7e328",
-    "url": "https://ides.illinois.gov/content/dam/soi/en/web/ides/ides_forms_and_publications/UI_tax_rates_2026.pdf"
+    "url": "https://ides.illinois.gov/content/dam/soi/en/web/ides/ides_forms_and_publications/UI_tax_rates_2027.pdf"
   },
   "us-il-supplemental": {
     "changed_at": "2026-12-18",
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": null,
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
@@ -685,7 +685,7 @@
   },
   "us-in-counties": {
     "changed_at": "2026-12-16",
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "W/dot:03c938fa-d920-412d-ab10-800ff4b23b7b:1797455412000:194650",
     "first_seen": "2026-10-28",
     "hash_scheme": "text-v1",
@@ -695,7 +695,7 @@
   },
   "us-in-dn01": {
     "changed_at": "2026-12-16",
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "W/dot:03c938fa-d920-412d-ab10-800ff4b23b7b:1797455412000:194650",
     "first_seen": "2026-10-28",
     "hash_scheme": "text-v1",
@@ -704,7 +704,7 @@
     "url": "https://www.in.gov/dor/files/dn01.pdf"
   },
   "us-in-sui": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "DWD New Employer Premium Rate (HTML)": {
         "changed_at": "2026-12-29",
@@ -735,7 +735,7 @@
   },
   "us-in-supplemental": {
     "changed_at": "2026-12-16",
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "W/dot:03c938fa-d920-412d-ab10-800ff4b23b7b:1797455412000:194650",
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
@@ -745,7 +745,7 @@
   },
   "us-ks-kw100": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"dfc972cef1fdb1:0\"",
     "hash_scheme": "text-v1",
     "last_modified": "Wed, 16 Oct 2024 17:15:50 GMT",
@@ -754,7 +754,7 @@
   },
   "us-ks-supplemental": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"dfc972cef1fdb1:0\"",
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
@@ -764,72 +764,72 @@
   },
   "us-ky-formula": {
     "changed_at": "2026-11-16",
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"{1C301C97-4836-49D7-9FA4-34235A6D5FC8},7\"",
     "first_seen": "2026-10-28",
     "hash_scheme": "text-v1",
     "last_modified": "Mon, 16 Nov 2026 16:06:04 GMT",
     "sha256": "3b15072154cecaa8e65d00783d17171a93f099146f95250ae7b0b2ba0f71bf92",
-    "url": "https://revenue.ky.gov/Forms/2026%20Withholding%20Formula.pdf"
+    "url": "https://revenue.ky.gov/Forms/2027%20Withholding%20Formula.pdf"
   },
   "us-ky-sui": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"0125f73cd28dd1:0\"",
     "first_seen": "2026-10-31",
     "hash_scheme": "text-v1",
     "last_modified": "Mon, 10 Aug 2026 13:37:56 GMT",
     "sha256": "948364e5b02f266a13b46598059f5d2bf1849084059862cd37fac2c137480cb1",
-    "url": "https://ui.ky.gov/Documents/KY-OUI_Employer%20Guide_2026.pdf"
+    "url": "https://ui.ky.gov/Documents/KY-OUI_Employer%20Guide_2027.pdf"
   },
   "us-ky-supplemental": {
     "changed_at": "2026-11-16",
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"{1C301C97-4836-49D7-9FA4-34235A6D5FC8},7\"",
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
     "last_modified": "Mon, 16 Nov 2026 16:06:04 GMT",
     "sha256": "3b15072154cecaa8e65d00783d17171a93f099146f95250ae7b0b2ba0f71bf92",
-    "url": "https://revenue.ky.gov/Forms/2026%20Withholding%20Formula.pdf"
+    "url": "https://revenue.ky.gov/Forms/2027%20Withholding%20Formula.pdf"
   },
   "us-la-r1306": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "0x8DE48D844A9BD7A",
     "first_seen": "2026-10-28",
     "hash_scheme": "text-v1",
     "last_modified": "Thu, 01 Jan 2026 01:51:23 GMT",
     "sha256": "894da1932daa836b9817ccb1515ba81913838cb2957f7948368c4e67a2daab27",
-    "url": "https://dam.ldr.la.gov/taxforms/1306-1-26.pdf"
+    "url": "https://dam.ldr.la.gov/taxforms/1306-1-27.pdf"
   },
   "us-la-supplemental": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "0x8DE48D844A9BD7A",
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
     "last_modified": "Thu, 01 Jan 2026 01:51:23 GMT",
     "sha256": "894da1932daa836b9817ccb1515ba81913838cb2957f7948368c4e67a2daab27",
-    "url": "https://dam.ldr.la.gov/taxforms/1306-1-26.pdf"
+    "url": "https://dam.ldr.la.gov/taxforms/1306-1-27.pdf"
   },
   "us-ma-circular-m": {
-    "changed_at": null,
-    "checked_at": "2026-12-31",
-    "etag": null,
+    "changed_at": "2027-01-01",
+    "checked_at": "2027-01-01",
+    "etag": "\"4+EdgXSuu6XACHOpyViH0w==\"",
     "first_seen": "2026-10-28",
     "hash_scheme": "text-v1",
-    "last_modified": "Wed, 21 Jan 2026 17:02:15 GMT",
-    "sha256": "d3f12716311bb9977c9597de25c89a79523d50a5bdc293ab7e68368a453f79a8",
-    "url": "https://www.mass.gov/doc/massachusetts-circular-m-income-tax-withholding-tables-at-50-effective-january-1-2026/download"
+    "last_modified": "Fri, 11 Dec 2026 20:42:44 GMT",
+    "sha256": "dbc307e15b643176f8b39401bc107e5e76caf164840c9e937395f32f353dee07",
+    "url": "https://www.mass.gov/doc/draft-massachusetts-circular-m-income-tax-withholding-tables-at-50-effective-january-1-2027/download"
   },
   "us-ma-pfml": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "Mass.gov PFML contribution rates page (HTML)": {
         "changed_at": "2026-11-18",
-        "etag": "\"1798730927-gzip\"",
+        "etag": "\"1798757072-gzip\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Thu, 31 Dec 2026 15:28:47 GMT",
+        "last_modified": "Thu, 31 Dec 2026 22:44:32 GMT",
         "sha256": "8ba1b2611fa6b1165dd6e373a3895cdf535d32f39b303c8c54903aad33fccb02",
         "url": "https://www.mass.gov/info-details/family-and-medical-leave-contribution-rates-for-employers"
       }
@@ -837,7 +837,7 @@
     "first_seen": "2026-10-29"
   },
   "us-ma-sui": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "DUA Table of Contribution Rates and Schedules A-G (PDF)": {
         "changed_at": null,
@@ -848,26 +848,26 @@
         "url": "https://www.mass.gov/doc/massachusetts-ui-tax-rate-schedules-a-g/download"
       },
       "M.G.L. c.151A s.14 \u2014 unemployment insurance taxable wage base (statute text, HTML)": {
-        "changed_at": "2026-12-31",
+        "changed_at": "2027-01-01",
         "etag": null,
         "hash_scheme": "text-v1",
         "last_modified": null,
-        "sha256": "49b3ac4cb4f525bbbb7259b36056467e36b35a0ab0bde9acb57cd24593aabdfc",
+        "sha256": "520639cb5092c89c74298b2a567c42a7a9a6ba763dcd2fe836ac5eb366fc6ac1",
         "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXI/Chapter151A/Section14"
       },
       "Mass.gov Employers that need to pay unemployment insurance (HTML)": {
         "changed_at": "2026-11-18",
-        "etag": "\"1798731204-gzip\"",
+        "etag": "\"1798757542-gzip\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Thu, 31 Dec 2026 15:33:24 GMT",
+        "last_modified": "Thu, 31 Dec 2026 22:52:22 GMT",
         "sha256": "96d51bc2aa992367860875de853e95c3833d1c1c038ececd8269a5e23ba42545",
         "url": "https://www.mass.gov/info-details/learn-about-employer-contributions-to-dua"
       },
       "Mass.gov Learn about UI contributions (HTML)": {
         "changed_at": "2026-11-18",
-        "etag": "\"1798731204-gzip\"",
+        "etag": "\"1798757542-gzip\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Thu, 31 Dec 2026 15:33:24 GMT",
+        "last_modified": "Thu, 31 Dec 2026 22:52:22 GMT",
         "sha256": "96d51bc2aa992367860875de853e95c3833d1c1c038ececd8269a5e23ba42545",
         "url": "https://www.mass.gov/service-details/learn-about-unemployment-insurance-ui-contributions"
       }
@@ -875,17 +875,17 @@
     "first_seen": "2026-10-30"
   },
   "us-ma-supplemental": {
-    "changed_at": null,
-    "checked_at": "2026-12-31",
-    "etag": "\"i0I/y/oas5CqJTWqpcb/7w==\"",
+    "changed_at": "2027-01-01",
+    "checked_at": "2027-01-01",
+    "etag": "\"4+EdgXSuu6XACHOpyViH0w==\"",
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
-    "last_modified": "Wed, 21 Jan 2026 17:02:15 GMT",
-    "sha256": "d3f12716311bb9977c9597de25c89a79523d50a5bdc293ab7e68368a453f79a8",
-    "url": "https://www.mass.gov/doc/massachusetts-circular-m-income-tax-withholding-tables-at-50-effective-january-1-2026/download"
+    "last_modified": "Fri, 11 Dec 2026 20:42:44 GMT",
+    "sha256": "dbc307e15b643176f8b39401bc107e5e76caf164840c9e937395f32f353dee07",
+    "url": "https://www.mass.gov/doc/draft-massachusetts-circular-m-income-tax-withholding-tables-at-50-effective-january-1-2027/download"
   },
   "us-md-sui": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "Maryland DOL tax rate table for the year (HTML)": {
         "changed_at": "2026-12-11",
@@ -908,26 +908,26 @@
   },
   "us-md-supplemental": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"0x8DE6A5DAED6049B\"",
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
     "last_modified": "Thu, 12 Feb 2026 17:39:33 GMT",
     "sha256": "ce61cef90c00bc41ad4f4a4913ea1f9f5be65db9c08b015d43c191d20883e0bf",
-    "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/instructions/withholding/2026/withholding-guide.pdf"
+    "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/instructions/withholding/2027/withholding-guide.pdf"
   },
   "us-md-withholding-guide": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"0x8DE6A5DAED6049B\"",
     "first_seen": "2026-10-28",
     "hash_scheme": "text-v1",
     "last_modified": "Thu, 12 Feb 2026 17:39:33 GMT",
     "sha256": "ce61cef90c00bc41ad4f4a4913ea1f9f5be65db9c08b015d43c191d20883e0bf",
-    "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/instructions/withholding/2026/withholding-guide.pdf"
+    "url": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/instructions/withholding/2027/withholding-guide.pdf"
   },
   "us-me-sui": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "MDOL Unemployment: Employers Frequently Asked Questions (HTML)": {
         "changed_at": "2026-11-13",
@@ -949,37 +949,37 @@
     "first_seen": "2026-10-31"
   },
   "us-me-supplemental": {
-    "changed_at": null,
-    "checked_at": "2026-12-31",
-    "etag": "\"2847e3-657c477766678\"",
+    "changed_at": "2027-01-01",
+    "checked_at": "2027-01-01",
+    "etag": "\"2773bc-65fd9155c6453\"",
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
-    "last_modified": "Wed, 29 Jul 2026 18:53:09 GMT",
-    "sha256": "8b481a6e8eb732d55212632fa58a1159d656e1289b844183d33f0d1b9a71afb3",
-    "url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/26_wh_tab_instr.pdf"
+    "last_modified": "Mon, 09 Nov 2026 14:50:31 GMT",
+    "sha256": "34519db75d30fe542014e14770df76510cdce47d3d4b8d5c77bc88d0f9a7df4f",
+    "url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/27_wh_tab_instr.pdf"
   },
   "us-me-wh-tab": {
-    "changed_at": "2026-10-28",
-    "checked_at": "2026-12-31",
-    "etag": "\"2847e3-657c477766678\"",
+    "changed_at": "2027-01-01",
+    "checked_at": "2027-01-01",
+    "etag": "\"2773bc-65fd9155c6453\"",
     "first_seen": "2026-10-28",
     "hash_scheme": "text-v1",
-    "last_modified": "Wed, 29 Jul 2026 18:53:09 GMT",
-    "sha256": "8b481a6e8eb732d55212632fa58a1159d656e1289b844183d33f0d1b9a71afb3",
-    "url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/26_wh_tab_instr.pdf"
+    "last_modified": "Mon, 09 Nov 2026 14:50:31 GMT",
+    "sha256": "34519db75d30fe542014e14770df76510cdce47d3d4b8d5c77bc88d0f9a7df4f",
+    "url": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/27_wh_tab_instr.pdf"
   },
   "us-mi-446": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "68d0176d0ad143239945ef502ddec2b7",
     "first_seen": "2026-10-28",
     "hash_scheme": "text-v1",
     "last_modified": "Thu, 26 Feb 2026 19:32:27 GMT",
     "sha256": "5cfe50e6842338649de7f97027f39659d830bb87e64e0c5834cf8e61b3a91b04",
-    "url": "https://www.michigan.gov/taxes/-/media/Project/Websites/taxes/Forms/SUW/TY2026/446_Withholding-Guide_2026.pdf"
+    "url": "https://www.michigan.gov/taxes/-/media/Project/Websites/taxes/Forms/SUW/TY2027/446_Withholding-Guide_2027.pdf"
   },
   "us-mi-albion": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "Albion Income Tax page (rates 1% / .5%, $600 exemption)": {
         "changed_at": "2026-11-10",
@@ -993,7 +993,7 @@
     "first_seen": "2026-10-31"
   },
   "us-mi-battle-creek": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "2024 BC-1040 Instructions (Exemptions are $750.00 per person)": {
         "changed_at": null,
@@ -1015,7 +1015,7 @@
     "first_seen": "2026-10-31"
   },
   "us-mi-benton-harbor": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "Benton Harbor Income Tax page (1% / 1/2%, exemptions $750)": {
         "changed_at": "2026-12-31",
@@ -1029,7 +1029,7 @@
     "first_seen": "2026-10-31"
   },
   "us-mi-big-rapids": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "2025 BR-1040 Individual Instructions (Resident 1%, Nonresident 0.5%, exemption $600)": {
         "changed_at": null,
@@ -1044,16 +1044,16 @@
   },
   "us-mi-detroit": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "4e1b3836ebb847d2b0618a9ed2e804d4",
     "first_seen": "2026-10-31",
     "hash_scheme": "text-v1",
     "last_modified": "Thu, 22 Oct 2026 18:27:48 GMT",
     "sha256": "56a4347e4149f22e20744e2bd76c3cb63ac3c4d74c73db434ae0971206aa7b13",
-    "url": "https://www.michigan.gov/taxes/-/media/Project/Websites/taxes/Forms/City-Withholding/TY2026/5469_ty2026.pdf"
+    "url": "https://www.michigan.gov/taxes/-/media/Project/Websites/taxes/Forms/City-Withholding/TY2027/5469_ty2027.pdf"
   },
   "us-mi-east-lansing": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "East Lansing Income Tax page (residents 1%, nonresidents 0.5%)": {
         "changed_at": "2026-12-22",
@@ -1075,7 +1075,7 @@
     "first_seen": "2026-10-31"
   },
   "us-mi-flint": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "2025 F-1040 Complete Booklet (1% / 0.5%, $600 per exemption)": {
         "changed_at": null,
@@ -1097,14 +1097,14 @@
     "first_seen": "2026-10-31"
   },
   "us-mi-grand-rapids": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "Income Tax Guide for Withholders (HTML; current rates 1.5% / 0.75%)": {
-        "changed_at": "2026-12-18",
+        "changed_at": "2027-01-01",
         "etag": null,
         "hash_scheme": "text-v1",
         "last_modified": null,
-        "sha256": "7debc402e47fe7915d65cdf1e2264598e85539565f8c93614b04c6c4bc2a9811",
+        "sha256": "6dc8e4d8da71cf6fdf940f0e5e7b02402c08dfff746f6a6cb471e93de1ef4d7f",
         "url": "https://www.grandrapidsmi.gov/departments/fiscal-services/income-tax/employers-and-withholders/income-tax-guide-for-withholders/"
       },
       "Withholding Tax Tables effective July 1, 2010 (1.5% / 0.75%, $600 exemption allowance)": {
@@ -1119,7 +1119,7 @@
     "first_seen": "2026-10-31"
   },
   "us-mi-hamtramck": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "2020 H-1040 Individual Tax Booklet with Instructions (Resident 1%, Nonresident 0.5%, exemption $600)": {
         "changed_at": null,
@@ -1141,7 +1141,7 @@
     "first_seen": "2026-10-31"
   },
   "us-mi-highland-park": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "2024 HP-1040 Individual Tax Booklet (Resident 2%, Nonresident 1%, exemption $600)": {
         "changed_at": null,
@@ -1163,7 +1163,7 @@
     "first_seen": "2026-10-31"
   },
   "us-mi-hudson": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "HU-1040 Instruction Booklet (1% / 1/2%; exemption $1,000.00)": {
         "changed_at": null,
@@ -1185,7 +1185,7 @@
     "first_seen": "2026-10-31"
   },
   "us-mi-ionia": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "Employer Withholding Tax Forms and Instructions 2026 (Use 1% / Use 1/2%)": {
         "changed_at": null,
@@ -1207,7 +1207,7 @@
     "first_seen": "2026-10-31"
   },
   "us-mi-jackson": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "J-1040 Instructions (1% resident, 1/2% nonresident, $600 per exemption)": {
         "changed_at": null,
@@ -1221,7 +1221,7 @@
     "first_seen": "2026-10-31"
   },
   "us-mi-lapeer": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "2025 L-1040 pages 1 & 2 (exemption amount of $600.00)": {
         "changed_at": null,
@@ -1243,7 +1243,7 @@
     "first_seen": "2026-10-31"
   },
   "us-mi-muskegon": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "2025 CF-M1040 Form and Instructions (1% / .5%; exemption value $600)": {
         "changed_at": null,
@@ -1257,7 +1257,7 @@
     "first_seen": "2026-10-31"
   },
   "us-mi-muskegon-heights": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "2024 Employer Withholding Booklet (Use 1% residents / .5% nonresidents)": {
         "changed_at": null,
@@ -1265,7 +1265,7 @@
         "hash_scheme": "text-v1",
         "last_modified": null,
         "sha256": "c50b8e96f1031aab59b6e5d2ed8845ca847429d1baaff6c73d5160ab35ee9a31",
-        "url": "https://muskegonheights.us/downloads/2024-employer-withholding-booklet/?wpdmdl=108764&ind=1707230145874&refresh=4d4378f4&filename=2024-Employer-withholding-booklet.pdf"
+        "url": "https://muskegonheights.us/downloads/2024-employer-withholding-booklet/?wpdmdl=108764&ind=1707230145874&refresh=1dd3ba59&filename=2024-Employer-withholding-booklet.pdf"
       },
       "2025 Individual Tax Booklet ($600 per exemption)": {
         "changed_at": null,
@@ -1273,13 +1273,13 @@
         "hash_scheme": "text-v1",
         "last_modified": null,
         "sha256": "9c3513fffeec738f82d9acee3b4ee5246d4c488bf152fd7f9f05cc4609a28def",
-        "url": "https://muskegonheights.us/downloads/2025-individual-tax-booklet/?wpdmdl=140446&ind=1771537993248&refresh=4d68fa0c&filename=2025-individual-tax-booklet.pdf"
+        "url": "https://muskegonheights.us/downloads/2025-individual-tax-booklet/?wpdmdl=140446&ind=1771537993248&refresh=6d50c5eb&filename=2025-individual-tax-booklet.pdf"
       }
     },
     "first_seen": "2026-10-31"
   },
   "us-mi-pontiac": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "2025 1040R Instructions (Each exemption is $600.00)": {
         "changed_at": null,
@@ -1301,7 +1301,7 @@
     "first_seen": "2026-10-31"
   },
   "us-mi-port-huron": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "2025 Port Huron 1040 Instructions (1% resident, 1/2 of 1% nonresident, $600 personal exemption)": {
         "changed_at": null,
@@ -1315,7 +1315,7 @@
     "first_seen": "2026-10-31"
   },
   "us-mi-portland": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "2025 P-1040 Resident return (exemptions: multiply by 1000)": {
         "changed_at": null,
@@ -1337,7 +1337,7 @@
     "first_seen": "2026-10-31"
   },
   "us-mi-saginaw": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "Saginaw Income Tax page (1.50% / 0.75%)": {
         "changed_at": "2026-12-22",
@@ -1359,7 +1359,7 @@
     "first_seen": "2026-10-31"
   },
   "us-mi-springfield": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "Springfield Income Tax page (1% / 0.5%; personal exemption $750)": {
         "changed_at": null,
@@ -1373,14 +1373,14 @@
     "first_seen": "2026-10-31"
   },
   "us-mi-sui": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "Michigan UIA Tax Rates and Liability FAQ (HTML)": {
-        "changed_at": "2026-12-04",
+        "changed_at": "2027-01-01",
         "etag": null,
         "hash_scheme": "text-v1",
         "last_modified": null,
-        "sha256": "db74894c1596bacb8bfc33135526452a5279f19c9fbf0fce08f97357c7197854",
+        "sha256": "70ab21b6dcdad0e75345d6b592f14b8a949a141fcdc285ca788ffd7e142759e1",
         "url": "https://www.michigan.gov/leo/bureaus-agencies/uia/employers/frequently-asked-questions-for-employers/for-employers/tax-rates-and-liability"
       }
     },
@@ -1388,16 +1388,16 @@
   },
   "us-mi-supplemental": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "68d0176d0ad143239945ef502ddec2b7",
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
     "last_modified": "Thu, 26 Feb 2026 19:32:27 GMT",
     "sha256": "5cfe50e6842338649de7f97027f39659d830bb87e64e0c5834cf8e61b3a91b04",
-    "url": "https://www.michigan.gov/taxes/-/media/Project/Websites/taxes/Forms/SUW/TY2026/446_Withholding-Guide_2026.pdf"
+    "url": "https://www.michigan.gov/taxes/-/media/Project/Websites/taxes/Forms/SUW/TY2027/446_Withholding-Guide_2027.pdf"
   },
   "us-mi-walker": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "Walker Income Tax FAQ (cross-check)": {
         "changed_at": "2026-12-06",
@@ -1419,7 +1419,7 @@
     "first_seen": "2026-10-31"
   },
   "us-mn-paid-leave": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "pl.mn.gov premium rate and contributions page (HTML)": {
         "changed_at": "2026-12-06",
@@ -1433,7 +1433,7 @@
     "first_seen": "2026-10-29"
   },
   "us-mn-sui": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "uimn.org New employer tax rates page (HTML)": {
         "changed_at": "2026-11-03",
@@ -1456,7 +1456,7 @@
   },
   "us-mn-supplemental": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": null,
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
@@ -1466,7 +1466,7 @@
   },
   "us-mn-wh-inst": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": null,
     "first_seen": "2026-10-28",
     "hash_scheme": "text-v1",
@@ -1475,23 +1475,23 @@
     "url": "https://www.revenue.state.mn.us/sites/default/files/2025-12/wh-inst-26.pdf"
   },
   "us-mo-4282": {
-    "changed_at": "2026-12-03",
-    "checked_at": "2026-12-31",
-    "etag": "\"6b116d26-7e5a0\"",
+    "changed_at": "2027-01-01",
+    "checked_at": "2027-01-01",
+    "etag": "\"6b0ee648-7adaf\"",
     "first_seen": "2026-10-28",
     "hash_scheme": "text-v1",
-    "last_modified": "Thu, 03 Dec 2026 13:22:46 GMT",
-    "sha256": "ef0ef0f3be8ca48a75781a356ea5e19da483018fa16fa274b9e1ee4bb885d639",
-    "url": "https://dor.mo.gov/forms/4282_2026.pdf"
+    "last_modified": "Tue, 01 Dec 2026 15:22:48 GMT",
+    "sha256": "d0dbec6a0ed22073e9da9a9ce76a5f65cdc21697bd89e5c7cb3de9a3c739c058",
+    "url": "https://dor.mo.gov/forms/4282_2027.pdf"
   },
   "us-mo-sui": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "Missouri DES Tax Rates page (HTML)": {
         "changed_at": "2026-11-03",
-        "etag": "W/\"1798738916-gzip\"",
+        "etag": "W/\"1798749819-gzip\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Thu, 31 Dec 2026 17:41:56 GMT",
+        "last_modified": "Thu, 31 Dec 2026 20:43:39 GMT",
         "sha256": "a8f7cbd9c4eb8a2c5f25ae938df288acef488692bec53706e06bcbfc60879a69",
         "url": "https://labor.mo.gov/des/employers/tax-rates"
       }
@@ -1499,18 +1499,18 @@
     "first_seen": "2026-10-31"
   },
   "us-mo-supplemental": {
-    "changed_at": "2026-12-03",
-    "checked_at": "2026-12-31",
-    "etag": "\"6b116d26-7e5a0\"",
+    "changed_at": "2027-01-01",
+    "checked_at": "2027-01-01",
+    "etag": "\"6b0ee648-7adaf\"",
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
-    "last_modified": "Thu, 03 Dec 2026 13:22:46 GMT",
-    "sha256": "ef0ef0f3be8ca48a75781a356ea5e19da483018fa16fa274b9e1ee4bb885d639",
-    "url": "https://dor.mo.gov/forms/4282_2026.pdf"
+    "last_modified": "Tue, 01 Dec 2026 15:22:48 GMT",
+    "sha256": "d0dbec6a0ed22073e9da9a9ce76a5f65cdc21697bd89e5c7cb3de9a3c739c058",
+    "url": "https://dor.mo.gov/forms/4282_2027.pdf"
   },
   "us-ms-89-700": {
     "changed_at": "2026-12-30",
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"312a04-663cd3baff7f8\"",
     "first_seen": "2026-10-28",
     "hash_scheme": "text-v1",
@@ -1520,7 +1520,7 @@
   },
   "us-ms-supplemental": {
     "changed_at": "2026-12-30",
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"312a04-663cd3baff7f8\"",
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
@@ -1530,7 +1530,7 @@
   },
   "us-mt-employer-guide": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"ebff29c22866dc1:0\"",
     "hash_scheme": "text-v1",
     "last_modified": "Fri, 05 Dec 2025 20:50:15 GMT",
@@ -1538,7 +1538,7 @@
     "url": "https://revenuefiles.mt.gov/files/Forms/Montana_Employer_and_Information_Agent_Guide_with_Tax_Tables.pdf"
   },
   "us-mt-sui": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "Montana UID Rate Explanation (PDF)": {
         "changed_at": "2026-12-15",
@@ -1553,7 +1553,7 @@
   },
   "us-mt-supplemental": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"ebff29c22866dc1:0\"",
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
@@ -1563,7 +1563,7 @@
   },
   "us-nc-30": {
     "changed_at": "2026-12-18",
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"15257-33896-1797603318-554033\"",
     "first_seen": "2026-10-28",
     "hash_scheme": "text-v1",
@@ -1572,7 +1572,7 @@
     "url": "https://www.ncdor.gov/income-tax-withholding-tables-and-instructions-employers/open"
   },
   "us-nc-sui": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "NC DES tax rate information page (HTML)": {
         "changed_at": "2026-12-02",
@@ -1587,7 +1587,7 @@
   },
   "us-nc-supplemental": {
     "changed_at": "2026-12-18",
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"15257-33896-1797603318-554033\"",
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
@@ -1597,7 +1597,7 @@
   },
   "us-nd-rates": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"3a8f17-6472f0676e209\"",
     "first_seen": "2026-10-28",
     "hash_scheme": "text-v1",
@@ -1607,17 +1607,17 @@
   },
   "us-nd-sui": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"164eb-64577d891d988\"",
     "first_seen": "2026-10-31",
     "hash_scheme": "text-v1",
     "last_modified": "Mon, 08 Dec 2025 21:54:57 GMT",
     "sha256": "073ab5c57391f83c66e56ca44e15cd78d77e0785198a2e3ed4c4541cfb78fbf7",
-    "url": "https://www.jobsnd.com/sites/www/files/documents/jsnd-documents/uitaxrateschedules2026.pdf"
+    "url": "https://www.jobsnd.com/sites/www/files/documents/jsnd-documents/uitaxrateschedules2027.pdf"
   },
   "us-nd-supplemental": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"3a8f17-6472f0676e209\"",
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
@@ -1627,7 +1627,7 @@
   },
   "us-ne-cir-en": {
     "changed_at": "2026-10-28",
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"6a905ee4-2aa105\"",
     "first_seen": "2026-10-28",
     "hash_scheme": "text-v1",
@@ -1637,17 +1637,17 @@
   },
   "us-ne-sui": {
     "changed_at": "2026-11-30",
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"7f8d895b1581dd1:0\"",
     "first_seen": "2026-10-31",
     "hash_scheme": "text-v1",
     "last_modified": "Mon, 30 Nov 2026 21:54:22 GMT",
     "sha256": "ad2873ab2c1bd8720cc4e636dce8795cfde28f27ae41946094ef4660d13aa6ad",
-    "url": "https://dol.nebraska.gov/webdocs/Resources/Items/2026%20UI%20guide%20to%20understanding.pdf"
+    "url": "https://dol.nebraska.gov/webdocs/Resources/Items/2027%20UI%20guide%20to%20understanding.pdf"
   },
   "us-ne-supplemental": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"6a905ee4-2aa105\"",
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
@@ -1656,7 +1656,7 @@
     "url": "https://revenue.nebraska.gov/sites/default/files/doc/business/Cir_En_2026/2027cir_en_whole.pdf"
   },
   "us-nj-njwt": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "NJ-WT, New Jersey Income Tax Withholding Instructions": {
         "changed_at": null,
@@ -1677,7 +1677,7 @@
     }
   },
   "us-nj-sui": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "NJ DOL Unemployment Insurance Contribution Rates table for the fiscal year in effect (PDF)": {
         "changed_at": null,
@@ -1699,7 +1699,7 @@
     "first_seen": "2026-10-30"
   },
   "us-nj-sui-employee": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "NJ Division of Employer Accounts rate information page (HTML)": {
         "changed_at": "2026-11-10",
@@ -1713,7 +1713,7 @@
     "first_seen": "2026-10-30"
   },
   "us-nj-supplemental": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "NJ-WT, New Jersey Income Tax Withholding Instructions": {
         "changed_at": null,
@@ -1735,7 +1735,7 @@
     "first_seen": "2026-11-03"
   },
   "us-nj-tdi-fli": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "NJ Division of Employer Accounts rate information page (HTML)": {
         "changed_at": "2026-11-10",
@@ -1750,7 +1750,7 @@
   },
   "us-nm-fyi104": {
     "changed_at": "2026-12-10",
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"510a0354cdbe696ef6498fd037d485a1\"",
     "first_seen": "2026-10-28",
     "hash_scheme": "text-v1",
@@ -1760,7 +1760,7 @@
   },
   "us-nm-supplemental": {
     "changed_at": "2026-12-10",
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"510a0354cdbe696ef6498fd037d485a1\"",
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
@@ -1769,23 +1769,23 @@
     "url": "https://realfile.tax.newmexico.gov/FYI-104.pdf"
   },
   "us-ny-dbl-pfl": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "NY PFL updates page for the year (HTML)": {
-        "changed_at": null,
+        "changed_at": "2027-01-01",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Thu, 31 Dec 2026 18:08:42 GMT",
-        "sha256": "4c0e900c2ae1625c3ad79add06f230b2e52a161fc275ee1421e6b1a644a896f8",
-        "url": "https://paidfamilyleave.ny.gov/2026"
+        "last_modified": "Thu, 31 Dec 2026 17:41:38 GMT",
+        "sha256": "8f74c1d313519438a6e154c0cdf9ac40abb4648f825ae9efb9da0f85590a8030",
+        "url": "https://paidfamilyleave.ny.gov/2027"
       },
       "NYS DFS: Decision on the Premium Rate for Paid Family Leave for the target year (HTML)": {
-        "changed_at": "2026-11-10",
+        "changed_at": "2027-01-01",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Thu, 31 Dec 2026 18:18:09 GMT",
-        "sha256": "4f42ec42f581bca49a6242538f46d0d3ccf4b1a63306a01251437e4a33f99d85",
-        "url": "https://www.dfs.ny.gov/apps-and-licensing/health-insurers/pfl-rate-decision-2026-page"
+        "last_modified": "Fri, 01 Jan 2027 00:15:07 GMT",
+        "sha256": "af0b32955218c4272c6b2c6691cb6a8e3860c72d8bdb093dfd05f80e88f05b89",
+        "url": "https://www.dfs.ny.gov/apps-and-licensing/health-insurers/pfl-rate-decision-2027-page"
       },
       "WCB: Disability Benefits and Paid Family Leave Insurance \u2014 employer page (HTML)": {
         "changed_at": "2026-11-20",
@@ -1800,7 +1800,7 @@
   },
   "us-ny-nys50tnyc": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"7ca8b-642b27f342680\"",
     "first_seen": "2026-10-29",
     "hash_scheme": "text-v1",
@@ -1810,7 +1810,7 @@
   },
   "us-ny-nys50tnys": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"5ddcc-642b27a13e500\"",
     "first_seen": "2026-10-28",
     "hash_scheme": "text-v1",
@@ -1820,7 +1820,7 @@
   },
   "us-ny-nys50ty": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"61de9-642b2746a4f40\"",
     "first_seen": "2026-10-29",
     "hash_scheme": "text-v1",
@@ -1829,7 +1829,7 @@
     "url": "https://www.tax.ny.gov/pdf/publications/withholding/nys50_t_y.pdf"
   },
   "us-ny-sui": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "NY DOL UI rate information page (HTML)": {
         "changed_at": "2026-12-10",
@@ -1852,7 +1852,7 @@
   },
   "us-ny-supplemental": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"5ddcc-642b27a13e500\"",
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
@@ -1862,7 +1862,7 @@
   },
   "us-oh-computer-formula": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"7568ab5b13e929ffc9e35d92d32a16de\"",
     "first_seen": "2026-10-28",
     "hash_scheme": "text-v1",
@@ -1872,7 +1872,7 @@
   },
   "us-oh-school-districts": {
     "changed_at": "2026-12-21",
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"a03934e077191531896fa57867152825\"",
     "first_seen": "2026-10-29",
     "hash_scheme": "text-v1",
@@ -1881,18 +1881,18 @@
     "url": "https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/employer_withholding/2026-2027%20NYP%20Updates/School_Districts_2027.pdf"
   },
   "us-oh-sui": {
-    "changed_at": null,
-    "checked_at": "2026-12-31",
-    "etag": "\"170deff7c9986befa57acb36cf66832f\"",
+    "changed_at": "2027-01-01",
+    "checked_at": "2027-01-01",
+    "etag": "\"1c65ded6827c3f8bd4e2cdf2996b3b01\"",
     "first_seen": "2026-10-30",
     "hash_scheme": "text-v1",
-    "last_modified": "Wed, 05 Nov 2025 20:09:07 GMT",
-    "sha256": "ae61d0a526e8715fbf8715a9d1c00ba309ff4772f86f812f6ef65c5eb9ba2a60",
-    "url": "https://dam.assets.ohio.gov/image/upload/jfs.ohio.gov/ouio/uctax/2026RateDetails.pdf"
+    "last_modified": "Mon, 09 Nov 2026 16:43:49 GMT",
+    "sha256": "040e36316114a3b56aa2d7dbacc954ab7191a36fea2c79fdbda89d8e338185fe",
+    "url": "https://dam.assets.ohio.gov/image/upload/jfs.ohio.gov/ouio/uctax/2027RateDetails.pdf"
   },
   "us-oh-supplemental": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"7568ab5b13e929ffc9e35d92d32a16de\"",
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
@@ -1901,37 +1901,37 @@
     "url": "https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/employer_withholding/2025%20Withholding%20Tables/WHT_OptionalComputerFormula_2025.pdf"
   },
   "us-ok-ow2": {
-    "changed_at": "2026-10-28",
-    "checked_at": "2026-12-31",
-    "etag": "\"e7250-65e36399b7c00\"",
+    "changed_at": "2027-01-01",
+    "checked_at": "2027-01-01",
+    "etag": "\"147860-661bbf47ee740\"",
     "first_seen": "2026-10-28",
     "hash_scheme": "text-v1",
-    "last_modified": "Mon, 19 Oct 2026 19:07:28 GMT",
-    "sha256": "6accb881c35c7dedc0abf6ef23064e0e02de1f3a3ebebc614370c853ecec95ad",
-    "url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/publications/businesses/withholding-tables/WHTables-2026.pdf"
+    "last_modified": "Thu, 03 Dec 2026 14:55:49 GMT",
+    "sha256": "7920d89c026d15781ef7c02de2a4ed9a27475d8f0c109d1c40324866d318ffa3",
+    "url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/publications/businesses/withholding-tables/WHTables-2027.pdf"
   },
   "us-ok-supplemental": {
-    "changed_at": null,
-    "checked_at": "2026-12-31",
-    "etag": "\"e7250-65e36399b7c00\"",
+    "changed_at": "2027-01-01",
+    "checked_at": "2027-01-01",
+    "etag": "\"147860-661bbf47ee740\"",
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
-    "last_modified": "Mon, 19 Oct 2026 19:07:28 GMT",
-    "sha256": "6accb881c35c7dedc0abf6ef23064e0e02de1f3a3ebebc614370c853ecec95ad",
-    "url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/publications/businesses/withholding-tables/WHTables-2026.pdf"
+    "last_modified": "Thu, 03 Dec 2026 14:55:49 GMT",
+    "sha256": "7920d89c026d15781ef7c02de2a4ed9a27475d8f0c109d1c40324866d318ffa3",
+    "url": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/publications/businesses/withholding-tables/WHTables-2027.pdf"
   },
   "us-or-formulas": {
-    "changed_at": null,
-    "checked_at": "2026-12-31",
-    "etag": "\"{5D478233-2AFF-4E00-9DBC-36F8C1F54B10},7\"",
+    "changed_at": "2027-01-01",
+    "checked_at": "2027-01-01",
+    "etag": "\"{8908A42C-CE9B-4C25-A03B-D763B4B01C8E},11\"",
     "first_seen": "2026-10-28",
     "hash_scheme": "text-v1",
-    "last_modified": "Thu, 26 Feb 2026 21:22:47 GMT",
-    "sha256": "5beea1190b4072da8fb027d211665a4899ffd43d4488ab9e910bde57261ed37d",
-    "url": "https://www.oregon.gov/dor/forms/FormsPubs/withholding-tax-formulas_206-436_2026.pdf"
+    "last_modified": "Tue, 29 Dec 2026 18:09:28 GMT",
+    "sha256": "9b609f85ce74abd8e33b9dd572360857a516961cb948605152164c780dcfbea1",
+    "url": "https://www.oregon.gov/dor/forms/FormsPubs/withholding-tax-formulas_206-436_2027.pdf"
   },
   "us-or-paid-leave": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "Oregon Employment Department press release: UI tax and Paid Leave Oregon rates for the target year (PDF; year-specific URL, bump annually)": {
         "changed_at": null,
@@ -1942,24 +1942,24 @@
         "url": "https://www.oregon.gov/employ/NewsAndMedia/Documents/2025-11-18_Tax_Rate_2026_Press_Release.pdf"
       },
       "Paid Leave Oregon employers page (HTML)": {
-        "changed_at": "2026-12-30",
+        "changed_at": "2027-01-01",
         "etag": null,
         "hash_scheme": "text-v1",
         "last_modified": null,
-        "sha256": "e0a7f08ef46d907ae866d916c957e792c75a69d106754a45cb8abb2c3dcdf9fc",
+        "sha256": "c94308b02d97ffb6ecbba57c15b7d6841396628baa7c9d1fa0a3749251329c94",
         "url": "https://paidleave.oregon.gov/employers/Pages/default.aspx"
       }
     },
     "first_seen": "2026-10-29"
   },
   "us-or-sui": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "OED Current Tax and Contribution Rates page (HTML)": {
         "changed_at": "2026-12-10",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Thu, 31 Dec 2026 18:38:46 GMT",
+        "last_modified": "Fri, 01 Jan 2027 00:22:11 GMT",
         "sha256": "75cd1b6201e6158b78dd238b67c4debc2e64c7705eb59d2722677e7568bbc001",
         "url": "https://www.oregon.gov/employ/businesses/pages/current-tax-rate.aspx"
       },
@@ -1975,32 +1975,32 @@
     "first_seen": "2026-10-31"
   },
   "us-or-supplemental": {
-    "changed_at": null,
-    "checked_at": "2026-12-31",
-    "etag": "\"{5D478233-2AFF-4E00-9DBC-36F8C1F54B10},7\"",
+    "changed_at": "2027-01-01",
+    "checked_at": "2027-01-01",
+    "etag": "\"{8908A42C-CE9B-4C25-A03B-D763B4B01C8E},11\"",
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
-    "last_modified": "Thu, 26 Feb 2026 21:22:47 GMT",
-    "sha256": "5beea1190b4072da8fb027d211665a4899ffd43d4488ab9e910bde57261ed37d",
-    "url": "https://www.oregon.gov/dor/forms/FormsPubs/withholding-tax-formulas_206-436_2026.pdf"
+    "last_modified": "Tue, 29 Dec 2026 18:09:28 GMT",
+    "sha256": "9b609f85ce74abd8e33b9dd572360857a516961cb948605152164c780dcfbea1",
+    "url": "https://www.oregon.gov/dor/forms/FormsPubs/withholding-tax-formulas_206-436_2027.pdf"
   },
   "us-pa-act32": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "Official EIT/PIT register with collectors (Excel, all municipalities)": {
-        "changed_at": "2026-12-15",
+        "changed_at": "2027-01-01",
         "etag": null,
         "hash_scheme": "text-v1",
         "last_modified": null,
-        "sha256": "e05f3861e6166327188ebeeb0b9cdd076a4832c30757121a15c947f1fe38bdb5",
-        "url": "https://apps.dced.pa.gov/munstats-public/ReportToPdf.aspx?report=EitWithCollector_Dyn_Excel&paramList=O;2026"
+        "sha256": "ec089a351c461ce106b9c4e62bf633fe4e27a5317c5e33b9c3ad06ad318bbafa",
+        "url": "https://apps.dced.pa.gov/munstats-public/ReportToPdf.aspx?report=EitWithCollector_Dyn_Excel&paramList=O;2027"
       }
     },
     "first_seen": "2026-10-31"
   },
   "us-pa-rev415": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"0x8DCAA7622C36D78\"",
     "hash_scheme": "text-v1",
     "last_modified": "Mon, 22 Jul 2024 17:45:54 GMT",
@@ -2008,13 +2008,13 @@
     "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/formsandpublications/formsforbusinesses/employerwithholding/documents/rev-415.pdf"
   },
   "us-pa-sui": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "L&I Yearly Tax Highlights (HTML)": {
         "changed_at": "2026-12-23",
-        "etag": "\"48023-663f1eda99b4b\"",
+        "etag": "\"48023-663ed5847518a\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Thu, 31 Dec 2026 18:09:45 GMT",
+        "last_modified": "Thu, 31 Dec 2026 12:41:39 GMT",
         "sha256": "1ebc15539945419b049853f9a166366e3f6c2b48cc75e02fce166d89f73e47cf",
         "url": "https://www.pa.gov/agencies/dli/resources/for-employers-and-educators/how-to-file/uc-tax/yearly-tax-highlights"
       },
@@ -2030,21 +2030,21 @@
     "first_seen": "2026-10-30"
   },
   "us-pa-sui-employee": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "L&I Employee Withholding page (HTML)": {
         "changed_at": "2026-12-23",
-        "etag": "\"3a712-663ef3fd73056\"",
+        "etag": "\"3a712-663e7be25abbb\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Thu, 31 Dec 2026 14:57:59 GMT",
+        "last_modified": "Thu, 31 Dec 2026 06:00:38 GMT",
         "sha256": "7d52567cf920734263fc5b531c3a7e8344f042bc63ab09daada52c3517dca25c",
         "url": "https://www.pa.gov/agencies/dli/resources/for-employers-and-educators/how-to-file/uc-tax/employee-withholding"
       },
       "L&I Yearly Tax Highlights (HTML)": {
         "changed_at": "2026-12-23",
-        "etag": "\"48023-663f1eda99b4b\"",
+        "etag": "\"48023-663ed5847518a\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Thu, 31 Dec 2026 18:09:45 GMT",
+        "last_modified": "Thu, 31 Dec 2026 12:41:39 GMT",
         "sha256": "1ebc15539945419b049853f9a166366e3f6c2b48cc75e02fce166d89f73e47cf",
         "url": "https://www.pa.gov/agencies/dli/resources/for-employers-and-educators/how-to-file/uc-tax/yearly-tax-highlights"
       }
@@ -2053,7 +2053,7 @@
   },
   "us-pa-supplemental": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"0x8DCAA7622C36D78\"",
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
@@ -2062,13 +2062,13 @@
     "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/formsandpublications/formsforbusinesses/employerwithholding/documents/rev-415.pdf"
   },
   "us-ri-sui": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "RI DLT Employer Tax Unit page (HTML)": {
         "changed_at": "2026-12-29",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Thu, 31 Dec 2026 18:03:10 GMT",
+        "last_modified": "Fri, 01 Jan 2027 00:16:38 GMT",
         "sha256": "fcc6f03fd418d5ff6322ea0ea0fed7656c38ca4693fb2a0370686132edbda074",
         "url": "https://dlt.ri.gov/employers/employer-tax-unit"
       },
@@ -2076,7 +2076,7 @@
         "changed_at": "2026-11-24",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Thu, 31 Dec 2026 18:00:03 GMT",
+        "last_modified": "Thu, 31 Dec 2026 23:30:35 GMT",
         "sha256": "88fa86de7c75a0f87dc47211c0ef029f33980977e1cd00ccbe226111c49bc5a5",
         "url": "https://dlt.ri.gov/press-releases/2026-tax-rates-unemployment-insurance-and-temporary-disability-insurance"
       }
@@ -2085,7 +2085,7 @@
   },
   "us-ri-supplemental": {
     "changed_at": "2026-12-12",
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": null,
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
@@ -2094,13 +2094,13 @@
     "url": "https://tax.ri.gov/sites/g/files/xkgbur541/files/2026-12/2027%20Withholding%20Tax%20Booklet.pdf"
   },
   "us-ri-tdi": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "RI DLT Employer Tax Unit page (HTML)": {
         "changed_at": "2026-12-29",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Thu, 31 Dec 2026 18:03:10 GMT",
+        "last_modified": "Fri, 01 Jan 2027 00:16:38 GMT",
         "sha256": "fcc6f03fd418d5ff6322ea0ea0fed7656c38ca4693fb2a0370686132edbda074",
         "url": "https://dlt.ri.gov/employers/employer-tax-unit"
       },
@@ -2108,7 +2108,7 @@
         "changed_at": "2026-11-24",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Thu, 31 Dec 2026 18:00:03 GMT",
+        "last_modified": "Thu, 31 Dec 2026 23:30:35 GMT",
         "sha256": "88fa86de7c75a0f87dc47211c0ef029f33980977e1cd00ccbe226111c49bc5a5",
         "url": "https://dlt.ri.gov/press-releases/2026-tax-rates-unemployment-insurance-and-temporary-disability-insurance"
       }
@@ -2117,7 +2117,7 @@
   },
   "us-ri-withholding-booklet": {
     "changed_at": "2026-12-12",
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": null,
     "first_seen": "2026-10-28",
     "hash_scheme": "text-v1",
@@ -2126,27 +2126,27 @@
     "url": "https://tax.ri.gov/sites/g/files/xkgbur541/files/2026-12/2027%20Withholding%20Tax%20Booklet.pdf"
   },
   "us-sc-supplemental": {
-    "changed_at": null,
-    "checked_at": "2026-12-31",
+    "changed_at": "2027-01-01",
+    "checked_at": "2027-01-01",
     "etag": null,
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
-    "last_modified": "Wed, 05 Nov 2025 20:15:03 GMT",
-    "sha256": "588edf32e0876bc842d41dea20eebac59c2b12e5457562d052c0c28ac5e9ffff",
-    "url": "https://dor.sc.gov/sites/dor/files/forms/WH1603F_2026.pdf"
+    "last_modified": "Tue, 17 Nov 2026 13:39:44 GMT",
+    "sha256": "8b70cfc22d25d144924b0ba5c86f764d516938d931dc0b9386756a15a612786f",
+    "url": "https://dor.sc.gov/sites/dor/files/forms/WH1603F_2027.pdf"
   },
   "us-sc-wh1603f": {
-    "changed_at": null,
-    "checked_at": "2026-12-31",
+    "changed_at": "2027-01-01",
+    "checked_at": "2027-01-01",
     "etag": null,
     "first_seen": "2026-10-28",
     "hash_scheme": "text-v1",
-    "last_modified": "Wed, 05 Nov 2025 20:15:03 GMT",
-    "sha256": "588edf32e0876bc842d41dea20eebac59c2b12e5457562d052c0c28ac5e9ffff",
-    "url": "https://dor.sc.gov/sites/dor/files/forms/WH1603F_2026.pdf"
+    "last_modified": "Tue, 17 Nov 2026 13:39:44 GMT",
+    "sha256": "8b70cfc22d25d144924b0ba5c86f764d516938d931dc0b9386756a15a612786f",
+    "url": "https://dor.sc.gov/sites/dor/files/forms/WH1603F_2027.pdf"
   },
   "us-sd-sui": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "SD DLR Reemployment Assistance Tax FAQ (HTML)": {
         "changed_at": "2026-11-10",
@@ -2160,7 +2160,7 @@
     "first_seen": "2026-10-31"
   },
   "us-tx-sui": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "TWC Commission discussion paper: unemployment insurance tax rates for the target year (PDF; year-specific URL, bump annually)": {
         "changed_at": null,
@@ -2183,7 +2183,7 @@
   },
   "us-ut-pub14": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"8a12d6acb1e5e43e1f524c914872f854\"",
     "hash_scheme": "text-v1",
     "last_modified": "Wed, 03 Jun 2026 19:43:21 GMT",
@@ -2191,7 +2191,7 @@
     "url": "https://files.tax.utah.gov/tax/forms/pubs/pub-14.pdf"
   },
   "us-ut-sui": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "Utah DWS Employer Advisor, Summer edition for the year (PDF; year-specific URL, bump annually)": {
         "changed_at": null,
@@ -2214,7 +2214,7 @@
   },
   "us-ut-supplemental": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"8a12d6acb1e5e43e1f524c914872f854\"",
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
@@ -2224,7 +2224,7 @@
   },
   "us-va-instructions": {
     "changed_at": "2026-10-28",
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": null,
     "hash_scheme": "text-v1",
     "last_modified": "Tue, 06 Oct 2026 14:44:02 GMT",
@@ -2232,7 +2232,7 @@
     "url": "https://www.tax.virginia.gov/sites/default/files/vatax-pdf/employer-withholding-instructions.pdf"
   },
   "us-va-sui": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "VEC FAQ: How are tax rates assigned (HTML)": {
         "changed_at": "2026-12-04",
@@ -2263,7 +2263,7 @@
   },
   "us-va-supplemental": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": null,
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
@@ -2272,23 +2272,23 @@
     "url": "https://www.tax.virginia.gov/sites/default/files/vatax-pdf/employer-withholding-instructions.pdf"
   },
   "us-vt-gb1210": {
-    "changed_at": null,
-    "checked_at": "2026-12-31",
+    "changed_at": "2027-01-01",
+    "checked_at": "2027-01-01",
     "etag": null,
     "first_seen": "2026-10-28",
     "hash_scheme": "text-v1",
-    "last_modified": "Mon, 22 Dec 2025 18:48:44 GMT",
-    "sha256": "4656760209691fdd4404f2a10fa4edf57622e24dc7dbaa10ac113f2775f9687d",
-    "url": "https://tax.vermont.gov/sites/tax/files/documents/GB-1210-2026.pdf"
+    "last_modified": "Wed, 23 Dec 2026 16:12:16 GMT",
+    "sha256": "0adf3e4378ff60cc97c44482ec746b08ca6aa62b77f98a1dbc9db0a0a8881f7a",
+    "url": "https://tax.vermont.gov/sites/tax/files/documents/GB-1210-2027.pdf"
   },
   "us-vt-sui": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "VDOL Unemployment Tax Rates page (HTML)": {
         "changed_at": "2026-12-20",
         "etag": "W/\"9841a44b8d35f588a17d043b918f1046-gzip\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Thu, 31 Dec 2026 18:25:35 GMT",
+        "last_modified": "Thu, 31 Dec 2026 23:55:59 GMT",
         "sha256": "5df7b22aa5155dd741480cb2afe52870ebf13202b4c8a82c835ed576c03cc982",
         "url": "https://labor.vermont.gov/unemployment-insurance/ui-employers/unemployment-tax-rates"
       },
@@ -2296,7 +2296,7 @@
         "changed_at": "2026-11-24",
         "etag": "W/\"5e92ec78625de0cff48c19d0f56f0f6b-gzip\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Thu, 31 Dec 2026 18:25:35 GMT",
+        "last_modified": "Fri, 01 Jan 2027 00:15:03 GMT",
         "sha256": "717d7eb0e90f814f3d83fd9c700bd9e6d34a014cc546607400e4307c6fda8671",
         "url": "https://labor.vermont.gov/press-release/vermont-department-labor-announces-unemployment-insurance-taxable-wage-base-2026"
       }
@@ -2304,53 +2304,53 @@
     "first_seen": "2026-10-31"
   },
   "us-vt-supplemental": {
-    "changed_at": null,
-    "checked_at": "2026-12-31",
+    "changed_at": "2027-01-01",
+    "checked_at": "2027-01-01",
     "etag": null,
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
-    "last_modified": "Mon, 22 Dec 2025 18:48:44 GMT",
-    "sha256": "4656760209691fdd4404f2a10fa4edf57622e24dc7dbaa10ac113f2775f9687d",
-    "url": "https://tax.vermont.gov/sites/tax/files/documents/GB-1210-2026.pdf"
+    "last_modified": "Wed, 23 Dec 2026 16:12:16 GMT",
+    "sha256": "0adf3e4378ff60cc97c44482ec746b08ca6aa62b77f98a1dbc9db0a0a8881f7a",
+    "url": "https://tax.vermont.gov/sites/tax/files/documents/GB-1210-2027.pdf"
   },
   "us-wa-pfml": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "ESD news release: Paid Family & Medical Leave premium rate for the target year (HTML)": {
         "changed_at": "2026-12-29",
-        "etag": "W/\"1798742144\"",
+        "etag": "W/\"1798761517\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Thu, 31 Dec 2026 18:35:44 GMT",
+        "last_modified": "Thu, 31 Dec 2026 23:58:37 GMT",
         "sha256": "7c121aec4bbf529b284caf39fc65c2fcdcb8d58b2b4dfe7a6a634bc0543cb433",
         "url": "https://esd.wa.gov/about-us/news-release/2025/paid-family-medical-leave-premium-rate-increases-113-2026"
       },
       "paidleave.wa.gov updates page (HTML)": {
-        "changed_at": "2026-12-17",
+        "changed_at": "2027-01-01",
         "etag": null,
         "hash_scheme": "text-v1",
         "last_modified": null,
-        "sha256": "985e8acd04004a186b2e6021a8cce6326110c1487a61bc5e8abe353396a630ac",
+        "sha256": "51b0320a04666e85e17e05bf5df07365dc734d2d503f0908870f03f54a96a821",
         "url": "https://paidleave.wa.gov/updates/"
       }
     },
     "first_seen": "2026-10-29"
   },
   "us-wa-sui": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "ESD How we determine tax rates (HTML)": {
         "changed_at": "2026-12-29",
-        "etag": "W/\"1798741967\"",
+        "etag": "W/\"1798761518\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Thu, 31 Dec 2026 18:32:47 GMT",
+        "last_modified": "Thu, 31 Dec 2026 23:58:38 GMT",
         "sha256": "1d476a3f8bc802f53feac552b714e7034dac70800f69bd6f8f7824f01fd1fcb5",
         "url": "https://esd.wa.gov/employer-requirements/unemployment-taxes/how-we-determine-tax-rates"
       },
       "ESD news release: new average annual wage estimates (taxable wage base) (HTML)": {
         "changed_at": "2026-12-29",
-        "etag": "W/\"1798741967\"",
+        "etag": "W/\"1798761966\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Thu, 31 Dec 2026 18:32:47 GMT",
+        "last_modified": "Fri, 01 Jan 2027 00:06:06 GMT",
         "sha256": "fb36c02996c9870f30a90f42b76df0b275069588e0412786ce42a947262fc005",
         "url": "https://esd.wa.gov/about-us/news-release/2026/new-average-annual-wage-estimates-adjust-unemployment-insurance-and-paid-leave-benefits"
       },
@@ -2366,7 +2366,7 @@
     "first_seen": "2026-10-30"
   },
   "us-wi-sui": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "DWD UI Tax Rates page (HTML)": {
         "changed_at": "2026-11-05",
@@ -2381,7 +2381,7 @@
   },
   "us-wi-supplemental": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"{9F372CA7-6250-41E2-9B14-4F11560D3E42},31pub\"",
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
@@ -2391,7 +2391,7 @@
   },
   "us-wi-w166": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"{9F372CA7-6250-41E2-9B14-4F11560D3E42},31pub\"",
     "hash_scheme": "text-v1",
     "last_modified": "Thu, 15 Jan 2026 21:11:58 GMT",
@@ -2400,7 +2400,7 @@
   },
   "us-wv-it1002a": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"{92C9646C-64AE-447E-8636-4D196307BA1B},10\"",
     "hash_scheme": "text-v1",
     "last_modified": "Wed, 01 Apr 2026 15:18:49 GMT",
@@ -2409,7 +2409,7 @@
   },
   "us-wv-supplemental": {
     "changed_at": null,
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "etag": "\"{92C9646C-64AE-447E-8636-4D196307BA1B},10\"",
     "first_seen": "2026-11-03",
     "hash_scheme": "text-v1",
@@ -2418,21 +2418,21 @@
     "url": "https://tax.wv.gov/Documents/Withholding/it100.2a.pdf"
   },
   "us-wy-sui": {
-    "checked_at": "2026-12-31",
+    "checked_at": "2027-01-01",
     "documents": {
       "WY DWS Unemployment Tax Rates page (HTML)": {
-        "changed_at": "2026-12-31",
+        "changed_at": "2027-01-01",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Thu, 31 Dec 2026 18:34:56 GMT",
-        "sha256": "10a6be27994fbe46ff313a95cf9258b2d2450d1b5baed88c6b8ddf3422285b13",
+        "last_modified": "Fri, 01 Jan 2027 00:22:09 GMT",
+        "sha256": "6e2ce13c68534dfe9903eee62f0168a026779c908fad8836b2e1cc5e9465eea0",
         "url": "https://dws.wyo.gov/dws-division/unemployment-insurance/employers/unemployment-tax-rates/"
       },
       "WY DWS Unemployment Taxable Wage Base page (HTML)": {
         "changed_at": "2026-12-31",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Thu, 31 Dec 2026 18:34:56 GMT",
+        "last_modified": "Fri, 01 Jan 2027 00:22:09 GMT",
         "sha256": "5da3f457eae8acb9a7c93e3956a2dcdd1e6d1cfffda76ca7e0c314c6af57fb3d",
         "url": "https://dws.wyo.gov/dws-division/unemployment-insurance/wyui/unemployment-taxable-wage-base/"
       }
