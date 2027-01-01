@@ -1,0 +1,28 @@
+schema_version: '0.2'
+jurisdiction: US-AK
+tax: state_unemployment_insurance
+effective_from: '2027-01-01'
+effective_to: null
+supersedes: data/us/ak/2026/sui.yaml
+sources:
+- document: Alaska {year} UI Tax Rates for Experienced Employers (HTML)
+  url: https://labor.alaska.gov/estax/2027-experience-rates.html
+  retrieved: '2027-01-01'
+  sha256: 4a6de5bc033c2cc1652757ab3918113f1d1dd059c4acdeb81c0657399c2cf88b
+  notes: Extracted by pipeline; pages per PR body
+- document: Alaska {year} UI Tax Rates for New (Industry) Employers (HTML)
+  url: https://labor.alaska.gov/estax/2027-industry-rates.html
+  retrieved: '2027-01-01'
+  sha256: 922a51e7753ceeb0b44a3ce3e24d8c88bba14bcada00f038d82a0f5628b86eca
+method: sui
+rounding:
+  to: '0.01'
+  mode: nearest
+  intermediate: none
+params:
+  wage_base: '56900.00'
+  new_employer_rate: '0.0100'
+  rate_range:
+    min: '0.0100'
+    max: '0.0540'
+  new_employer_rate_construction: '0.0100'
