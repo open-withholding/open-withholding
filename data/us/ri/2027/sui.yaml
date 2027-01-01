@@ -1,0 +1,30 @@
+schema_version: '0.2'
+jurisdiction: US-RI
+tax: state_unemployment_insurance
+effective_from: '2027-01-01'
+effective_to: null
+supersedes: data/us/ri/2026/sui.yaml
+sources:
+- document: 'RI DLT press release: Tax Rates for Unemployment Insurance and Temporary Disability Insurance
+    for the target year (HTML; year-specific URL, bump annually)'
+  url: https://dlt.ri.gov/press-releases/2026-tax-rates-unemployment-insurance-and-temporary-disability-insurance
+  retrieved: '2027-01-01'
+  sha256: d8c8e1365ac66778986076ff1ae8eae1a8237175be6c7c4472625ef39e8499f7
+  notes: Extracted by pipeline; pages per PR body
+- document: RI DLT Employer Tax Unit page (HTML)
+  url: https://dlt.ri.gov/employers/employer-tax-unit
+  retrieved: '2027-01-01'
+  sha256: a170f9c7117de919c18c167d0a3a976bf4acca5ea407b4029258e9a4c2efd7e9
+method: sui
+rounding:
+  to: '0.01'
+  mode: nearest
+  intermediate: none
+params:
+  wage_base: '32000'
+  new_employer_rate: '0.0100'
+  rate_range: null
+  surtaxes:
+  - name: Job Development Fund Assessment
+    rate: '0.0021'
+    wage_base: '32000'
