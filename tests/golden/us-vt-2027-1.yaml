@@ -1,0 +1,16 @@
+source:
+  document: GB-1210, Vermont Income Tax Withholding Instructions, Tables and Charts (2027)
+  page: 9
+  example: Employee paid $1800 each week, W-4VT claims two withholding allowances and married status;
+    weekly/married table
+as_of: '2027-06-15'
+input:
+  pay_frequency: weekly
+  gross_wages: '1800'
+  state:
+  - jurisdiction: US-VT
+    filing_status: married
+    allowances: 2
+    additional_withholding: '0'
+expect:
+  state_withholding: '45.25'
