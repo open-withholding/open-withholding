@@ -1,0 +1,18 @@
+schema_version: '0.1'
+jurisdiction: US-OR
+tax: supplemental_wage_withholding
+effective_from: '2027-01-01'
+effective_to: null
+source:
+  document: 150-206-436, Oregon Withholding Tax Formulas — supplemental wage rule (2027)
+  url: https://www.oregon.gov/dor/forms/FormsPubs/withholding-tax-formulas_206-436_2027.pdf
+  retrieved: '2027-01-01'
+  sha256: 9b609f85ce74abd8e33b9dd572360857a516961cb948605152164c780dcfbea1
+  notes: Extracted by pipeline; pages per PR body
+method: supplemental_flat_rate
+rounding:
+  to: '1.00'
+  mode: nearest
+  intermediate: none
+params:
+  rate: '0.08'
