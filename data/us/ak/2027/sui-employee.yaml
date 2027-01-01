@@ -1,0 +1,25 @@
+schema_version: '0.1'
+jurisdiction: US-AK
+tax: state_unemployment_insurance_employee
+effective_from: '2027-01-01'
+effective_to: null
+supersedes: data/us/ak/2026/sui-employee.yaml
+source:
+  document: Alaska {year} UI Tax Rates for Experienced Employers (HTML) (2027)
+  url: https://labor.alaska.gov/estax/2027-experience-rates.html
+  retrieved: '2027-01-01'
+  sha256: 4a6de5bc033c2cc1652757ab3918113f1d1dd059c4acdeb81c0657399c2cf88b
+  notes: Extracted by pipeline; pages per PR body
+method: sdi
+rounding:
+  to: '0.01'
+  mode: nearest
+  intermediate: none
+params:
+  wage_definition: futa
+  ytd_tracker: sui_wages
+  components:
+  - name: employee_ui
+    rate: '0.0050'
+    employee_share: '1'
+    wage_base: '56900.00'
