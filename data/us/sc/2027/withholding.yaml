@@ -1,0 +1,32 @@
+schema_version: '0.1'
+jurisdiction: US-SC
+tax: state_income_withholding
+effective_from: '2027-01-01'
+effective_to: null
+supersedes: data/us/sc/2026/withholding.yaml
+source:
+  document: WH-1603F, Formula for Computing South Carolina Withholding Tax (2027)
+  url: https://dor.sc.gov/sites/dor/files/forms/WH1603F_2027.pdf
+  retrieved: '2027-01-01'
+  sha256: 8b70cfc22d25d144924b0ba5c86f764d516938d931dc0b9386756a15a612786f
+  notes: Extracted by pipeline; pages per PR body
+method: annualized_percentage
+rounding:
+  to: '0.01'
+  mode: nearest
+  intermediate: none
+params:
+  allowance_amount: '2250'
+  percent_deduction:
+    rate: '0.10'
+    cap: '3750'
+    requires_allowances: true
+  credit_per_allowance: null
+  brackets:
+    all:
+    - over: '0'
+      rate: '0.0199'
+      base: '0'
+    - over: '19000'
+      rate: '0.0521'
+      base: '378.10'
