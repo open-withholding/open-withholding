@@ -1,0 +1,29 @@
+schema_version: '0.2'
+jurisdiction: US-OR
+tax: state_disability_insurance
+effective_from: '2027-01-01'
+effective_to: null
+supersedes: data/us/or/2026/sdi.yaml
+sources:
+- document: 'Oregon Employment Department press release: UI tax and Paid Leave Oregon rates for the target
+    year (PDF; year-specific URL, bump annually)'
+  url: https://www.oregon.gov/employ/NewsAndMedia/Documents/2025-11-18_Tax_Rate_2026_Press_Release.pdf
+  retrieved: '2027-01-01'
+  sha256: e2d04f2af8d35856f023821613eddfc68ce88e87075bfe3f9d3d087b5488a1f9
+  notes: Extracted by pipeline; pages per PR body
+- document: Paid Leave Oregon employers page (HTML)
+  url: https://paidleave.oregon.gov/employers/Pages/default.aspx
+  retrieved: '2027-01-01'
+  sha256: 1ba1840d23f36fb7d6428d1e45284cf15c9a7d94a01b7e7ca03a40e98d990c17
+method: sdi
+rounding:
+  to: '0.01'
+  mode: nearest
+  intermediate: none
+params:
+  wage_definition: fica
+  components:
+  - name: paid_leave
+    rate: '0.0100'
+    employee_share: '0.60'
+    wage_base: '192300'
