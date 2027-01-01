@@ -1,0 +1,18 @@
+schema_version: '0.1'
+jurisdiction: US-MO
+tax: supplemental_wage_withholding
+effective_from: '2027-01-01'
+effective_to: null
+source:
+  document: Form 4282, Employer's Tax Guide — supplemental wage rule (2027)
+  url: https://dor.mo.gov/forms/4282_2027.pdf
+  retrieved: '2027-01-01'
+  sha256: d0dbec6a0ed22073e9da9a9ce76a5f65cdc21697bd89e5c7cb3de9a3c739c058
+  notes: Extracted by pipeline; pages per PR body
+method: supplemental_flat_rate
+rounding:
+  to: '1.00'
+  mode: nearest
+  intermediate: none
+params:
+  rate: '0.047'
