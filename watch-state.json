@@ -510,7 +510,7 @@
         "changed_at": "2026-12-23",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Sat, 02 Jan 2027 05:56:17 GMT",
+        "last_modified": "Sat, 02 Jan 2027 13:30:29 GMT",
         "sha256": "e01907b75a85e73d5369a6b8e6298991722de82a38afb8a094bc32925e590a5d",
         "url": "https://labor.hawaii.gov/ui/contribution-rates-explained/"
       },
@@ -518,7 +518,7 @@
         "changed_at": "2026-12-23",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Sat, 02 Jan 2027 05:56:16 GMT",
+        "last_modified": "Sat, 02 Jan 2027 13:30:27 GMT",
         "sha256": "6efddc570fd0a3faeb46a538b9a5baa32339980e7eaf7b3c7f230e62ff183a3d",
         "url": "https://labor.hawaii.gov/ui/tax-rate-schedule-and-weekly-benefit-amount/"
       }
@@ -827,9 +827,9 @@
     "documents": {
       "Mass.gov PFML contribution rates page (HTML)": {
         "changed_at": "2027-01-01",
-        "etag": "\"1798841026-gzip\"",
+        "etag": "\"1798883331-gzip\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Fri, 01 Jan 2027 22:03:46 GMT",
+        "last_modified": "Sat, 02 Jan 2027 09:48:51 GMT",
         "sha256": "a0896d2e446594a9427fc839e2b93844193c4594b6312b142eddce37fddd9cb4",
         "url": "https://www.mass.gov/info-details/family-and-medical-leave-contribution-rates-for-employers"
       }
@@ -852,22 +852,22 @@
         "etag": null,
         "hash_scheme": "text-v1",
         "last_modified": null,
-        "sha256": "4af0e6f9806a54f7c370822dc5b3e5771c65390eedecea8a09381adb34d64a68",
+        "sha256": "ab5fe9be68e6d18bfd8cfbc557bfbb35322a95ab3f6de0b204ea00f725d26e4a",
         "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXI/Chapter151A/Section14"
       },
       "Mass.gov Employers that need to pay unemployment insurance (HTML)": {
         "changed_at": "2027-01-01",
-        "etag": "\"1798834678-gzip\"",
+        "etag": "\"1798885417-gzip\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Fri, 01 Jan 2027 20:17:58 GMT",
+        "last_modified": "Sat, 02 Jan 2027 10:23:37 GMT",
         "sha256": "350914d165de6678130e9415e1ed8f3b3652dc016579921090ecf4c2debac54f",
         "url": "https://www.mass.gov/info-details/learn-about-employer-contributions-to-dua"
       },
       "Mass.gov Learn about UI contributions (HTML)": {
         "changed_at": "2027-01-01",
-        "etag": "\"1798834678-gzip\"",
+        "etag": "\"1798885417-gzip\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Fri, 01 Jan 2027 20:17:58 GMT",
+        "last_modified": "Sat, 02 Jan 2027 10:23:37 GMT",
         "sha256": "350914d165de6678130e9415e1ed8f3b3652dc016579921090ecf4c2debac54f",
         "url": "https://www.mass.gov/service-details/learn-about-unemployment-insurance-ui-contributions"
       }
@@ -1273,7 +1273,7 @@
         "hash_scheme": "text-v1",
         "last_modified": null,
         "sha256": "9c3513fffeec738f82d9acee3b4ee5246d4c488bf152fd7f9f05cc4609a28def",
-        "url": "https://muskegonheights.us/downloads/2025-individual-tax-booklet/?wpdmdl=140446&ind=1771537993248&refresh=748b5b29&filename=2025-individual-tax-booklet.pdf"
+        "url": "https://muskegonheights.us/downloads/2025-individual-tax-booklet/?wpdmdl=140446&ind=1771537993248&refresh=8911ed2d&filename=2025-individual-tax-booklet.pdf"
       }
     },
     "first_seen": "2026-10-31"
@@ -1542,9 +1542,9 @@
     "documents": {
       "Montana UID Rate Explanation (PDF)": {
         "changed_at": "2026-12-15",
-        "etag": "\"9ae9e367df99dd1:0\"",
+        "etag": "\"1a653d99a89add1:0\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Fri, 01 Jan 2027 11:01:09 GMT",
+        "last_modified": "Sat, 02 Jan 2027 11:01:20 GMT",
         "sha256": "6427bed92fa4621e28de66bfc18c64061bbc5d82ecbedacad895d54398293f66",
         "url": "https://uid.dli.mt.gov/_docs/contributions-bureau/Rate-Explanation.pdf"
       }
@@ -1959,7 +1959,7 @@
         "changed_at": "2026-12-10",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Sat, 02 Jan 2027 05:56:35 GMT",
+        "last_modified": "Sat, 02 Jan 2027 13:30:46 GMT",
         "sha256": "75cd1b6201e6158b78dd238b67c4debc2e64c7705eb59d2722677e7568bbc001",
         "url": "https://www.oregon.gov/employ/businesses/pages/current-tax-rate.aspx"
       },
@@ -2012,9 +2012,9 @@
     "documents": {
       "L&I Yearly Tax Highlights (HTML)": {
         "changed_at": "2026-12-23",
-        "etag": "\"48023-6640fd4cd518e\"",
+        "etag": "\"48023-66412f4a7a781\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Sat, 02 Jan 2027 05:50:17 GMT",
+        "last_modified": "Sat, 02 Jan 2027 09:33:57 GMT",
         "sha256": "1ebc15539945419b049853f9a166366e3f6c2b48cc75e02fce166d89f73e47cf",
         "url": "https://www.pa.gov/agencies/dli/resources/for-employers-and-educators/how-to-file/uc-tax/yearly-tax-highlights"
       },
@@ -2034,17 +2034,17 @@
     "documents": {
       "L&I Employee Withholding page (HTML)": {
         "changed_at": "2026-12-23",
-        "etag": "\"3a712-6640f09326c79\"",
+        "etag": "\"3a712-66413c1220b9c\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Sat, 02 Jan 2027 04:53:21 GMT",
+        "last_modified": "Sat, 02 Jan 2027 10:31:07 GMT",
         "sha256": "7d52567cf920734263fc5b531c3a7e8344f042bc63ab09daada52c3517dca25c",
         "url": "https://www.pa.gov/agencies/dli/resources/for-employers-and-educators/how-to-file/uc-tax/employee-withholding"
       },
       "L&I Yearly Tax Highlights (HTML)": {
         "changed_at": "2026-12-23",
-        "etag": "\"48023-6640fd4cd518e\"",
+        "etag": "\"48023-66412f4a7a781\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Sat, 02 Jan 2027 05:50:17 GMT",
+        "last_modified": "Sat, 02 Jan 2027 09:33:57 GMT",
         "sha256": "1ebc15539945419b049853f9a166366e3f6c2b48cc75e02fce166d89f73e47cf",
         "url": "https://www.pa.gov/agencies/dli/resources/for-employers-and-educators/how-to-file/uc-tax/yearly-tax-highlights"
       }
@@ -2068,7 +2068,7 @@
         "changed_at": "2027-01-01",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Sat, 02 Jan 2027 05:12:52 GMT",
+        "last_modified": "Sat, 02 Jan 2027 12:29:59 GMT",
         "sha256": "336d10637f890bb5294080d9b48962a6085a45d24226aa318f560ddfabcbeb5e",
         "url": "https://dlt.ri.gov/employers/employer-tax-unit"
       },
@@ -2076,7 +2076,7 @@
         "changed_at": "2027-01-01",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Sat, 02 Jan 2027 05:56:01 GMT",
+        "last_modified": "Sat, 02 Jan 2027 13:01:44 GMT",
         "sha256": "27c10e9e84958923209f2a363d9cb7ed0c23779bdbe08a80ed3543ac8c98f2d5",
         "url": "https://dlt.ri.gov/press-releases/2026-tax-rates-unemployment-insurance-and-temporary-disability-insurance"
       }
@@ -2100,7 +2100,7 @@
         "changed_at": "2027-01-01",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Sat, 02 Jan 2027 05:12:52 GMT",
+        "last_modified": "Sat, 02 Jan 2027 12:29:59 GMT",
         "sha256": "336d10637f890bb5294080d9b48962a6085a45d24226aa318f560ddfabcbeb5e",
         "url": "https://dlt.ri.gov/employers/employer-tax-unit"
       },
@@ -2108,7 +2108,7 @@
         "changed_at": "2027-01-01",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Sat, 02 Jan 2027 05:56:01 GMT",
+        "last_modified": "Sat, 02 Jan 2027 13:01:44 GMT",
         "sha256": "27c10e9e84958923209f2a363d9cb7ed0c23779bdbe08a80ed3543ac8c98f2d5",
         "url": "https://dlt.ri.gov/press-releases/2026-tax-rates-unemployment-insurance-and-temporary-disability-insurance"
       }
@@ -2236,25 +2236,25 @@
     "documents": {
       "VEC FAQ: How are tax rates assigned (HTML)": {
         "changed_at": "2026-12-04",
-        "etag": "\"1798799920\"",
+        "etag": "\"1798886735\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Fri, 01 Jan 2027 10:38:40 GMT",
+        "last_modified": "Sat, 02 Jan 2027 10:45:35 GMT",
         "sha256": "9a300d439636221d506beeb204869987412975a7dfc952c34754b37018cc1ffd",
         "url": "https://www.vec.virginia.gov/FAQs/employers/how-are-tax-rates-assigned"
       },
       "VEC FAQ: What factors determine my tax rate (HTML)": {
         "changed_at": "2026-12-04",
-        "etag": "\"1798823885\"",
+        "etag": "\"1798892128\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Fri, 01 Jan 2027 17:18:05 GMT",
+        "last_modified": "Sat, 02 Jan 2027 12:15:28 GMT",
         "sha256": "6d18d067a21168491bb395b3b53ea3083cbef2db5cd863f2d2aca6967b0565c7",
         "url": "https://vec.virginia.gov/FAQs/employers/what-factors-determine-my-tax-rate"
       },
       "VEC FAQ: What is the wage base for each employee (HTML)": {
         "changed_at": "2026-12-04",
-        "etag": "\"1798803184\"",
+        "etag": "\"1798886658\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Fri, 01 Jan 2027 11:33:04 GMT",
+        "last_modified": "Sat, 02 Jan 2027 10:44:18 GMT",
         "sha256": "6719cd44f655326e0b7d7b9e8712bf2323d3d28d35d0478901f5b9038e090e21",
         "url": "https://www.vec.virginia.gov/FAQs/employers/what-wage-base-each-employee-i-will-pay-taxes"
       }
@@ -2288,15 +2288,15 @@
         "changed_at": "2027-01-01",
         "etag": "W/\"a7a5f12a1b9e8e5cdb0acc8b37556df8-gzip\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Sat, 02 Jan 2027 05:41:36 GMT",
+        "last_modified": "Sat, 02 Jan 2027 13:16:42 GMT",
         "sha256": "c450609bac692de0655cc0f7aa71b841767956952630b6de3b5ce7ec7e2edb2d",
         "url": "https://labor.vermont.gov/unemployment-insurance/ui-employers/unemployment-tax-rates"
       },
       "VDOL press release: taxable wage base for the year (HTML; year-specific URL, bump annually)": {
         "changed_at": "2027-01-01",
-        "etag": "W/\"c56747cc58936732d6378c34791b1a7d-gzip\"",
+        "etag": "W/\"b7360feec0bdb4a431c12f5d03fcea63-gzip\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Sat, 02 Jan 2027 05:56:32 GMT",
+        "last_modified": "Sat, 02 Jan 2027 13:30:45 GMT",
         "sha256": "0015736bd21e1342e4c9db88af7e55f0ad888b259580ec65c3749b520525beb8",
         "url": "https://labor.vermont.gov/press-release/vermont-department-labor-announces-unemployment-insurance-taxable-wage-base-2026"
       }
@@ -2317,11 +2317,11 @@
     "checked_at": "2027-01-02",
     "documents": {
       "ESD news release: Paid Family & Medical Leave premium rate for the target year (HTML)": {
-        "changed_at": "2026-12-29",
-        "etag": "W/\"1798820011\"",
+        "changed_at": "2027-01-02",
+        "etag": "W/\"1798877633\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Fri, 01 Jan 2027 16:13:31 GMT",
-        "sha256": "7c121aec4bbf529b284caf39fc65c2fcdcb8d58b2b4dfe7a6a634bc0543cb433",
+        "last_modified": "Sat, 02 Jan 2027 08:13:53 GMT",
+        "sha256": "6dcabdc9b797c9f4ce3cd54f75d507a324231f3d9b8f398049e713ff7177b13e",
         "url": "https://esd.wa.gov/about-us/news-release/2025/paid-family-medical-leave-premium-rate-increases-113-2026"
       },
       "paidleave.wa.gov updates page (HTML)": {
@@ -2339,19 +2339,19 @@
     "checked_at": "2027-01-02",
     "documents": {
       "ESD How we determine tax rates (HTML)": {
-        "changed_at": "2027-01-01",
-        "etag": "W/\"1798819545\"",
+        "changed_at": "2027-01-02",
+        "etag": "W/\"1798877153\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Fri, 01 Jan 2027 16:05:45 GMT",
-        "sha256": "aabee97eabf93a96c14913742144acf74a606e20962531af53e54252ba4f81e1",
+        "last_modified": "Sat, 02 Jan 2027 08:05:53 GMT",
+        "sha256": "abf22d2d0e977dfe366a87e6556ca7f3231adcdf5d30f84d757f5729ca8e55fd",
         "url": "https://esd.wa.gov/employer-requirements/unemployment-taxes/how-we-determine-tax-rates"
       },
       "ESD news release: new average annual wage estimates (taxable wage base) (HTML)": {
-        "changed_at": "2026-12-29",
-        "etag": "W/\"1798819659\"",
+        "changed_at": "2027-01-02",
+        "etag": "W/\"1798877153\"",
         "hash_scheme": "text-v1",
-        "last_modified": "Fri, 01 Jan 2027 16:07:39 GMT",
-        "sha256": "fb36c02996c9870f30a90f42b76df0b275069588e0412786ce42a947262fc005",
+        "last_modified": "Sat, 02 Jan 2027 08:05:53 GMT",
+        "sha256": "fdd7b6fcbdb0a632a153b188ddb06ed6caea3da7b3224527c93a89d70fbe994e",
         "url": "https://esd.wa.gov/about-us/news-release/2026/new-average-annual-wage-estimates-adjust-unemployment-insurance-and-paid-leave-benefits"
       },
       "ESD tax rates for employers \u2014 rate-class table for the target year (PDF)": {
@@ -2424,7 +2424,7 @@
         "changed_at": "2027-01-01",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Sat, 02 Jan 2027 05:56:34 GMT",
+        "last_modified": "Sat, 02 Jan 2027 13:29:08 GMT",
         "sha256": "6e2ce13c68534dfe9903eee62f0168a026779c908fad8836b2e1cc5e9465eea0",
         "url": "https://dws.wyo.gov/dws-division/unemployment-insurance/employers/unemployment-tax-rates/"
       },
@@ -2432,7 +2432,7 @@
         "changed_at": "2027-01-01",
         "etag": null,
         "hash_scheme": "text-v1",
-        "last_modified": "Sat, 02 Jan 2027 05:52:53 GMT",
+        "last_modified": "Sat, 02 Jan 2027 13:28:57 GMT",
         "sha256": "83026ce2be22de41d2fff2e6e49f33e4a1865cba828a7c1ef0aea8a92a9fd4dd",
         "url": "https://dws.wyo.gov/dws-division/unemployment-insurance/wyui/unemployment-taxable-wage-base/"
       }
